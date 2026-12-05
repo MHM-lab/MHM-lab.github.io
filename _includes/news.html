@@ -21,7 +21,7 @@
 {% assign label = ui.paper_label %}{% capture text %}{% if pub[k_hl] %}{{ pub[k_hl] }}{% elsif pub.highlight %}{{ pub.highlight }}{% else %}{{ pub.title }}{% endif %}{% endcapture %}{% assign href = plink | prepend: nbase %}
 {% else %}
 {% assign label = item[k_label] | default: item.label %}{% assign text = item[k_text] | default: item.text %}
-{% assign href = item.link %}{% if item.link and item.link contains '://' %}{% elsif item.link %}{% assign href = item.link | prepend: nbase %}{% endif %}
+{% assign href = item.link %}{% if item.link and item.link contains '://' %}{% elsif item.link and item.link contains '/assets/' %}{% elsif item.link %}{% assign href = item.link | prepend: nbase %}{% endif %}
 {% endif %}
 {% comment %} Four levels, most important first: important update (important: true) > paper > talk or preprint > other.
   An entry that is several things (e.g. "Talk & paper") takes the most important level. {% endcomment %}

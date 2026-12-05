@@ -8,6 +8,26 @@
 # important: true  -> shown as an important update (strongest highlight). Optional.
 # venue: optional, where it was published or presented (shown in italics with an accent line, like papers).
 
+- label: Guest talk
+  date: "2026-12"
+  label_de: Gastvortrag
+  text: >-
+    Age Niels Holstein gives the guest talk “Finding the Thread: Meaning in Psychopathology”, drawing on his own experience of depression and psychosis. Friday, 11 December, 14:15, in person and on Zoom. Everyone is welcome.
+  text_de: >-
+    Age Niels Holstein hält den Gastvortrag „Finding the Thread: Meaning in Psychopathology“ und stützt sich dabei auf seine eigenen Erfahrungen mit Depression und Psychose. Freitag, 11. Dezember, 14:15 Uhr, vor Ort und per Zoom. Alle sind herzlich willkommen.
+  link: /assets/flyers/2026-12-11-holstein-guest-talk.pdf
+  label_zh: 特邀报告
+  text_zh: >-
+    Age Niels Holstein 将作题为“Finding the Thread: Meaning in Psychopathology”的特邀报告，结合他本人经历抑郁和精神病性发作的亲身体验。时间：12月11日（星期五）14:15，现场及 Zoom 线上同步进行。欢迎所有人参加。
+  label_hi: अतिथि व्याख्यान
+  text_hi: >-
+    Age Niels Holstein अवसाद और साइकोसिस के अपने निजी अनुभवों के आधार पर “Finding the Thread: Meaning in Psychopathology” विषय पर अतिथि व्याख्यान देते हैं। शुक्रवार, 11 दिसंबर, 14:15 बजे, प्रत्यक्ष रूप से और Zoom पर। सभी का स्वागत है।
+  label_es: Charla invitada
+  text_es: >-
+    Age Niels Holstein ofrece la charla invitada «Finding the Thread: Meaning in Psychopathology», basada en su propia experiencia de depresión y psicosis. Viernes 11 de diciembre, 14:15, presencial y por Zoom. Todo el mundo es bienvenido.
+  label_fr: Conférence invitée
+  text_fr: >-
+    Age Niels Holstein donne la conférence invitée « Finding the Thread: Meaning in Psychopathology », à partir de sa propre expérience de la dépression et de la psychose. Vendredi 11 décembre, 14 h 15, sur place et sur Zoom. Tout le monde est bienvenu.
 - label: Thesis
   date: "2026-10"
   label_de: Abschlussarbeit
