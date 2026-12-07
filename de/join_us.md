@@ -9,11 +9,11 @@ description: "Offene Stellen, Abschlussarbeiten und Praktika im Labor für Menta
 
 ## Offene Stellen
 
-**Ausschreibungen** für Postdoc-, Promotions-, Data-Scientist- und HiWi-Stellen finden Sie hier.
+*Ausschreibungen* für Postdoc-, Promotions-, Data-Scientist- und HiWi-Stellen finden Sie hier.
 
-**Bewerbung:** Senden Sie [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) Ihren Lebenslauf, eine kurze Darstellung Ihrer Interessen sowie die offiziellen Universitäts- oder Firmen-E-Mail-Adressen und Telefonnummern Ihrer Referenzen.
+*Bewerbung:* Senden Sie [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) Ihren Lebenslauf, eine kurze Darstellung Ihrer Interessen sowie die offiziellen Universitäts- oder Firmen-E-Mail-Adressen und Telefonnummern Ihrer Referenzen.
 
-**Stipendien und Fragen:** Melden Sie sich auch gern, wenn Sie sich mit uns um eine eigene Förderung bewerben möchten, etwa ein Marie-Curie-Stipendium, oder wenn Sie Fragen haben.
+*Stipendien und Fragen:* Melden Sie sich auch gern, wenn Sie sich mit uns um eine eigene Förderung bewerben möchten, etwa ein Marie-Curie-Stipendium, oder wenn Sie Fragen haben.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Arbeiten bei uns</h2>

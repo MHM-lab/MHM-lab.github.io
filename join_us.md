@@ -8,11 +8,11 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 
 ## Open positions
 
-**Open calls** for postdoc, PhD, data scientist, and HiWi positions appear here.
+*Open calls* for postdoc, PhD, data scientist, and HiWi positions appear here.
 
-**To apply**, send [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and your references' official university or company email addresses and phone numbers.
+*To apply*, send [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and your references' official university or company email addresses and phone numbers.
 
-**Fellowships and questions:** please also get in touch if you would like to apply for your own funding with us, such as a Marie Curie fellowship, or if you have questions.
+*Fellowships and questions:* please also get in touch if you would like to apply for your own funding with us, such as a Marie Curie fellowship, or if you have questions.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Working with us</h2>
