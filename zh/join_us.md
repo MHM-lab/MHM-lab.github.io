@@ -7,11 +7,13 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 
 <p class="highlight">好奇、上进、友善，并且愿意踏实投入？我们很期待收到您的来信。</p>
 
-我们位于耶拿大学（弗里德里希·席勒大学）。申请时，请将您的简历和一份简短的研究兴趣陈述通过电子邮件发送给 [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com)。如果您希望与我们一起申请个人资助（例如玛丽·居里学者项目），或有其他任何问题，也欢迎以同样方式联系我们。
-
 ## 招聘职位
 
-博士后、博士研究生、数据科学家和学生助研（HiWi）职位的招聘信息将在此发布。我们随时欢迎主动申请。
+**招聘信息**：博士后、博士研究生、数据科学家和学生助研（HiWi）职位的招聘信息将在此发布。
+
+**申请方式**：请向 [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) 发送您的简历、简短的研究兴趣陈述，以及推荐人的大学或公司官方电子邮箱和电话号码。
+
+**奖学金与问题**：如果您希望与我们一起申请个人资助（例如玛丽·居里学者项目），或有任何问题，也欢迎与我们联系。
 
 <!-- 带有 "toggle" 类的按钮会就地展开 id 相同的 <section class="toggle-panel">。 -->
 <h2>与我们共事</h2>
@@ -82,5 +84,4 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 </ul>
 <p><a href="/zh/moving_to_jena/">阅读指南 →</a></p>
 </section>
-
 

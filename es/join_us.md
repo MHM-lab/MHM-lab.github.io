@@ -7,11 +7,13 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 
 <p class="highlight">¿Siente curiosidad y motivación, valora la amabilidad y tiene ganas de esforzarse? Nos encantará saber de usted.</p>
 
-Estamos en la Universidad Friedrich Schiller de Jena. Para presentar su candidatura, envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV y una breve descripción de sus intereses. Lo mismo vale si desea solicitar con nosotros financiación propia (p. ej., una beca Marie Curie) o si tiene cualquier otra pregunta.
-
 ## Puestos vacantes
 
-Aquí publicaremos las convocatorias de puestos de posdoc, doctorado, ciencia de datos y asistente estudiantil (HiWi). Las candidaturas espontáneas son siempre bienvenidas.
+**Convocatorias:** aquí publicamos los puestos de posdoc, doctorado, ciencia de datos y asistente estudiantil (HiWi).
+
+**Candidaturas:** envíe a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los correos oficiales de universidad o empresa y teléfonos de sus referencias.
+
+**Becas y preguntas:** escríbanos también si desea solicitar con nosotros financiación propia, como una beca Marie Curie, o si tiene preguntas.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Trabajar con nosotros</h2>
@@ -82,5 +84,4 @@ Aquí publicaremos las convocatorias de puestos de posdoc, doctorado, ciencia de
 </ul>
 <p><a href="/es/moving_to_jena/">Leer la guía →</a></p>
 </section>
-
 

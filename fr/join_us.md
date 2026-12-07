@@ -7,11 +7,13 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 
 <p class="highlight">De la curiosité, de la motivation, de la bienveillance et l’envie de vous investir ? Nous serons heureux d’avoir de vos nouvelles.</p>
 
-Nous sommes basés à l’Université Friedrich-Schiller d’Iéna. Pour postuler, envoyez par e-mail à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV et une courte présentation de vos centres d’intérêt. Il en va de même si vous souhaitez solliciter avec nous un financement individuel (par exemple une bourse Marie Curie) ou si vous avez d’autres questions.
-
 ## Postes ouverts
 
-Les offres de postes de postdoc, de doctorat, de data scientist et d’assistant de recherche (HiWi) seront publiées ici. Les candidatures spontanées sont toujours les bienvenues.
+**Offres de postes :** nous publions ici les postes de postdoc, de doctorat, de data scientist et d’assistant de recherche (HiWi).
+
+**Candidatures :** envoyez à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV, une courte présentation de vos centres d’intérêt et l’adresse e-mail officielle d’université ou d’entreprise et le numéro de téléphone de vos référents.
+
+**Bourses et questions :** n’hésitez pas non plus à nous écrire si vous souhaitez solliciter avec nous votre propre financement, par exemple une bourse Marie Curie, ou si vous avez des questions.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Travailler avec nous</h2>
@@ -82,5 +84,4 @@ Les offres de postes de postdoc, de doctorat, de data scientist et d’assistant
 </ul>
 <p><a href="/fr/moving_to_jena/">Lire le guide →</a></p>
 </section>
-
 

@@ -6,11 +6,13 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 
 <p class="highlight">Curious, driven, kind, and ready to put in the work? We would love to hear from you.</p>
 
-We are based at Friedrich Schiller University Jena. To apply, email [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV and a short statement of your interests. The same applies if you would like to apply for individual funding with us (e.g., a Marie Curie fellowship) or have any other questions.
-
 ## Open positions
 
-Open calls for postdoc, PhD, data scientist, and HiWi positions will be posted here. Unsolicited applications are always welcome.
+**Open calls** for postdoc, PhD, data scientist, and HiWi positions appear here.
+
+**To apply**, send [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and your references' official university or company email addresses and phone numbers.
+
+**Fellowships and questions:** please also get in touch if you would like to apply for your own funding with us, such as a Marie Curie fellowship, or if you have questions.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Working with us</h2>
@@ -81,5 +83,4 @@ Open calls for postdoc, PhD, data scientist, and HiWi positions will be posted h
 </ul>
 <p><a href="/moving_to_jena/">Read the guide →</a></p>
 </section>
-
 

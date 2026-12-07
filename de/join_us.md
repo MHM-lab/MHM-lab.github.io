@@ -7,11 +7,13 @@ description: "Offene Stellen, Abschlussarbeiten und Praktika im Labor für Menta
 
 <p class="highlight">Neugierig, motiviert, freundlich und bereit, anzupacken? Dann freuen wir uns auf Ihre Nachricht.</p>
 
-Wir sind an der Friedrich-Schiller-Universität Jena. Für eine Bewerbung senden Sie [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) bitte Ihren Lebenslauf und eine kurze Darstellung Ihrer Interessen per E-Mail. Das gilt auch, wenn Sie sich mit uns um eine eigene Förderung bewerben möchten (z. B. ein Marie-Curie-Stipendium) oder andere Fragen haben.
-
 ## Offene Stellen
 
-Ausschreibungen für Postdoc-, Promotions-, Data-Scientist- und HiWi-Stellen veröffentlichen wir hier. Initiativbewerbungen sind jederzeit willkommen.
+**Ausschreibungen** für Postdoc-, Promotions-, Data-Scientist- und HiWi-Stellen finden Sie hier.
+
+**Bewerbung:** Senden Sie [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) Ihren Lebenslauf, eine kurze Darstellung Ihrer Interessen sowie die offiziellen Universitäts- oder Firmen-E-Mail-Adressen und Telefonnummern Ihrer Referenzen.
+
+**Stipendien und Fragen:** Melden Sie sich auch gern, wenn Sie sich mit uns um eine eigene Förderung bewerben möchten, etwa ein Marie-Curie-Stipendium, oder wenn Sie Fragen haben.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Arbeiten bei uns</h2>
@@ -82,5 +84,4 @@ Ausschreibungen für Postdoc-, Promotions-, Data-Scientist- und HiWi-Stellen ver
 </ul>
 <p><a href="/de/moving_to_jena/">Zum Leitfaden →</a></p>
 </section>
-
 
