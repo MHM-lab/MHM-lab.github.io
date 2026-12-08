@@ -13,6 +13,7 @@ description: "Cours et séminaires sur les neurosciences, l’imagerie cérébra
 <h2>{{ course.title }}</h2>
 <p class="meta">{{ course.when_fr | default: course.when }}</p>
 {{ course.teaser_fr | default: course.teaser | markdownify }}
+{% if course.homepage %}<p class="buttons compact"><a class="button" href="{{ course.homepage }}">Site du cours →</a></p>{% endif %}
 <details class="course-details">
 <summary>Détails du cours</summary>
 {{ course.details_fr | default: course.details | markdownify }}

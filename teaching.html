@@ -12,6 +12,7 @@ description: "Courses and seminars on neuroscience, brain imaging, machine learn
 <h2>{{ course.title }}</h2>
 <p class="meta">{{ course.when }}</p>
 {{ course.teaser | markdownify }}
+{% if course.homepage %}<p class="buttons compact"><a class="button" href="{{ course.homepage }}">Course homepage →</a></p>{% endif %}
 <details class="course-details">
 <summary>Course details</summary>
 {{ course.details | markdownify }}
