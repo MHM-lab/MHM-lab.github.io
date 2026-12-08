@@ -4,6 +4,8 @@ lang: fr
 title: "Politique de confidentialité"
 description: "Politique de confidentialité du site web du laboratoire Mental Health Mapping."
 sections: collapsible
+back_to: /
+back_title: home
 ---
 
 Cette page explique ce qu’il advient de vos données lorsque vous consultez ce site web.

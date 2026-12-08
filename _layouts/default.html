@@ -67,7 +67,7 @@
   {% comment %} Pages with "sections: cards" show each section (## heading) as a card, like the courses {% endcomment %}
   {% comment %} "sections: collapsible": each card shows only its heading and opens on click {% endcomment %}
   {% if page.sections == "cards" or page.sections == "collapsible" %}{% assign parts = content | split: '<h2' %}{{ parts | first }}{% for part in parts offset: 1 %}{% if page.sections == "collapsible" %}{% assign head = part | split: '</h2>' | first %}{% assign body = part | remove_first: head | remove_first: '</h2>' %}<details class="section-card"><summary><h2{{ head }}</h2></summary>{{ body }}</details>{% else %}<section class="section-card"><h2{{ part }}</section>{% endif %}{% endfor %}{% else %}{{ content }}{% endif %}
-  {% if page.back_to %}{% assign back_label = ui.nav[page.back_title] | default: page.back_title %}<p class="back-link"><a class="button secondary" href="{{ base }}{{ page.back_to }}">← {{ ui.back }} {{ back_label }}</a></p>{% endif %}
+  {% if page.back_to %}{% assign bt = page.back_title %}{% assign back_label = ui.nav[bt] %}{% unless back_label %}{% assign back_label = ui[bt] | default: bt %}{% endunless %}<p class="back-link"><a class="button secondary" href="{{ base }}{{ page.back_to }}">← {{ ui.back }} {{ back_label }}</a></p>{% endif %}
 </main>
 
 <footer class="site-footer">

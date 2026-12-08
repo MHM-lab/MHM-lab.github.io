@@ -2,6 +2,7 @@
 # Pages for a language live under /<code>/ (English at the root). Data texts use fields like bio_zh, text_fr.
 en:
   lang_name: English
+  home: "Home"
   back: "Back to"
   home_title: "Thomas Wolfers · Mental Health Mapping Lab · NeuroAI and Brain Health · Jena and Tübingen"
   html_lang: en
@@ -37,7 +38,8 @@ en:
   - Dec
 de:
   lang_name: Deutsch
-  back: "Zurück zu"
+  home: "Startseite"
+  back: "Zurück:"
   home_title: "Thomas Wolfers · Labor für Mental Health Mapping · NeuroAI und Gehirngesundheit · Jena und Tübingen"
   html_lang: de
   og_locale: de_DE
@@ -72,6 +74,7 @@ de:
   - Dez.
 zh:
   lang_name: 中文
+  home: "首页"
   back: "返回"
   home_title: "Thomas Wolfers · Mental Health Mapping 实验室 · 神经人工智能与脑健康 · 耶拿与图宾根"
   html_lang: zh-Hans
@@ -107,6 +110,7 @@ zh:
   - 12月
 hi:
   lang_name: हिन्दी
+  home: "मुख्य पृष्ठ"
   back: "वापस जाएँ:"
   home_title: "Thomas Wolfers · Mental Health Mapping प्रयोगशाला · NeuroAI और मस्तिष्क स्वास्थ्य · येना और ट्यूबिंगन"
   html_lang: hi
@@ -142,6 +146,7 @@ hi:
   - दिसंबर
 es:
   lang_name: Español
+  home: "Inicio"
   back: "Volver:"
   home_title: "Thomas Wolfers · Laboratorio Mental Health Mapping · NeuroAI y salud cerebral · Jena y Tubinga"
   html_lang: es
@@ -177,6 +182,7 @@ es:
   - diciembre
 fr:
   lang_name: Français
+  home: "Accueil"
   back: "Retour :"
   home_title: "Thomas Wolfers · Laboratoire Mental Health Mapping · NeuroAI et santé cérébrale · Iéna et Tübingen"
   html_lang: fr

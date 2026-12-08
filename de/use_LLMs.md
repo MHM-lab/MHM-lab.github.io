@@ -6,7 +6,7 @@ description: "Wie das Labor für Mental Health Mapping große Sprachmodelle in S
 sections: cards
 nav_parent: /join_us/
 back_to: /values/
-back_title: Werte
+back_title: values
 ---
 
 Große Sprachmodelle (Large Language Models, LLMs) können hilfreich sein, um Ideen zu strukturieren oder Texte sprachlich zu verbessern. Gleichzeitig werfen sie wichtige Fragen zu wissenschaftlicher Integrität, Transparenz und Verantwortlichkeit auf.

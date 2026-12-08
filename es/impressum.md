@@ -4,6 +4,8 @@ lang: es
 title: "Aviso legal"
 description: "Aviso legal (Impressum) del sitio web del laboratorio Mental Health Mapping."
 sections: cards
+back_to: /
+back_title: home
 ---
 
 Este es un sitio web sin fines comerciales que presenta el trabajo científico del laboratorio Mental Health Mapping.

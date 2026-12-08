@@ -4,6 +4,8 @@ lang: zh
 title: "隐私政策"
 description: "Mental Health Mapping 实验室网站的隐私政策。"
 sections: collapsible
+back_to: /
+back_title: home
 ---
 
 本页说明您访问本网站时，您的数据会如何处理。

@@ -4,6 +4,8 @@ lang: fr
 title: "Mentions légales"
 description: "Mentions légales (Impressum) du site web du laboratoire Mental Health Mapping."
 sections: cards
+back_to: /
+back_title: home
 ---
 
 Ce site web non commercial présente les travaux scientifiques du laboratoire Mental Health Mapping.

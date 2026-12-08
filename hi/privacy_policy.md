@@ -4,6 +4,8 @@ lang: hi
 title: "गोपनीयता नीति"
 description: "Mental Health Mapping प्रयोगशाला की वेबसाइट की गोपनीयता नीति।"
 sections: collapsible
+back_to: /
+back_title: home
 ---
 
 यह पृष्ठ बताता है कि इस वेबसाइट पर आने पर आपके डेटा का क्या होता है।

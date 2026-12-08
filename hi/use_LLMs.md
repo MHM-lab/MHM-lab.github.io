@@ -6,7 +6,7 @@ description: "Mental Health Mapping प्रयोगशाला पढ़ा�
 sections: cards
 nav_parent: /join_us/
 back_to: /values/
-back_title: मूल्य
+back_title: values
 ---
 
 बड़े भाषा मॉडल (Large Language Models, LLM) विचारों को व्यवस्थित करने या भाषा को निखारने में उपयोगी हो सकते हैं। साथ ही, वे अकादमिक सत्यनिष्ठा, पारदर्शिता और जवाबदेही से जुड़े महत्वपूर्ण प्रश्न भी उठाते हैं।

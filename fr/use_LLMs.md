@@ -6,7 +6,7 @@ description: "Comment le laboratoire Mental Health Mapping utilise les grands mo
 sections: cards
 nav_parent: /join_us/
 back_to: /values/
-back_title: Valeurs
+back_title: values
 ---
 
 Les grands modèles de langage (Large Language Models, LLM) peuvent être utiles pour structurer des idées ou améliorer un texte. Ils soulèvent en même temps des questions importantes d’intégrité scientifique, de transparence et de responsabilité.

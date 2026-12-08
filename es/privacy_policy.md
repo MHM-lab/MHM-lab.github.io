@@ -4,6 +4,8 @@ lang: es
 title: "Política de privacidad"
 description: "Política de privacidad del sitio web del laboratorio Mental Health Mapping."
 sections: collapsible
+back_to: /
+back_title: home
 ---
 
 En esta página se explica qué ocurre con sus datos cuando visita este sitio web.

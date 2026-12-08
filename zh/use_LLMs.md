@@ -6,7 +6,7 @@ description: "Mental Health Mapping 实验室如何在学习、论文发表和�
 sections: cards
 nav_parent: /join_us/
 back_to: /values/
-back_title: 价值观
+back_title: values
 ---
 
 大语言模型（Large Language Models，LLM）可以帮助梳理思路或润色语言。与此同时，它们也带来了有关学术诚信、透明度和问责的重要问题。

@@ -6,7 +6,7 @@ description: "Cómo utiliza el laboratorio Mental Health Mapping los grandes mod
 sections: cards
 nav_parent: /join_us/
 back_to: /values/
-back_title: Valores
+back_title: values
 ---
 
 Los grandes modelos de lenguaje (*large language models*, LLM) pueden ser útiles para estructurar ideas o pulir la redacción. Al mismo tiempo, plantean cuestiones importantes de integridad académica, transparencia y responsabilidad.

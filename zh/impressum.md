@@ -4,6 +4,8 @@ lang: zh
 title: "法律声明"
 description: "Mental Health Mapping 实验室网站的法律声明（Impressum）。"
 sections: cards
+back_to: /
+back_title: home
 ---
 
 本网站为非商业性网站，用于介绍 Mental Health Mapping 实验室的科研工作。
