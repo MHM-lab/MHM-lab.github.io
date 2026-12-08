@@ -37,51 +37,10 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 <p>Les compétences évoluent avec le temps et selon les sujets. La relation entre encadrant et étudiant est donc dynamique, et non figée. Nous veillons à ce que l’ego n’y prenne pas de place.</p>
 </section>
 
-<h2>Mieux nous connaître</h2>
-<div class="buttons compact">
-<a class="button secondary toggle" href="#values">Nos valeurs</a>
-<a class="button secondary toggle" href="#community">Communauté</a>
-<a class="button secondary toggle" href="#moving">S’installer à Iéna</a>
-</div>
-<section class="toggle-panel" id="values">
-<h3>Nos valeurs</h3>
-<p>Nos valeurs sont des principes qui nous guident dans l’incertitude, et non des règles rigides :</p>
+<h2 id="more">En savoir plus</h2>
 <ul>
-<li>Une communication attentive, bienveillante et honnête</li>
-<li>Se réjouir ensemble et se soutenir</li>
-<li>Accueillir la diversité</li>
-<li>Apprendre de ses échecs</li>
-<li>Notre position sur l’intelligence artificielle</li>
-<li>Où nous publions, et pourquoi</li>
+<li><a href="/fr/values/">Nos valeurs</a>: notre façon de travailler ensemble</li>
+<li><a href="/fr/community/">Communauté</a>: notre ancrage institutionnel et nos contributions</li>
+<li><a href="/fr/moving_to_jena/">S’installer à Iéna</a></li>
 </ul>
-<p><a href="/fr/values/">Lire nos valeurs →</a></p>
-</section>
-<section class="toggle-panel" id="community">
-<h3>Communauté</h3>
-<p>Notre ancrage institutionnel et nos contributions actuelles :</p>
-<ul>
-<li>Workshop on Machine Learning in Clinical Neuroimaging (MLCN) à MICCAI</li>
-<li>Congrès de l’ECNP et ECNP Network on AI in Mental Health</li>
-<li>ELLIS Unit Jena</li>
-<li>Digital Academy de l’Université Friedrich-Schiller d’Iéna</li>
-<li>Centre allemand pour la santé mentale (DZPG), site d’Iéna</li>
-</ul>
-<p><a href="/fr/community/">En savoir plus sur notre communauté →</a></p>
-</section>
-<section class="toggle-panel" id="moving">
-<h3>S’installer à Iéna</h3>
-<p>Un guide personnel rédigé par Thomas Wolfers, qui aborde :</p>
-<ul>
-<li>L’environnement de recherche</li>
-<li>Les premiers pas</li>
-<li>Les loisirs à Iéna et dans les environs</li>
-<li>La recherche d’un logement</li>
-<li>La langue</li>
-<li>Les revenus et le coût de la vie</li>
-<li>La protection sociale</li>
-<li>La famille et la garde d’enfants</li>
-<li>Les congés</li>
-</ul>
-<p><a href="/fr/moving_to_jena/">Lire le guide →</a></p>
-</section>
 

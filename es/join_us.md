@@ -37,51 +37,10 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 <p>Las competencias cambian con el tiempo y según el tema, por lo que la relación entre mentor y estudiante es dinámica, no fija. Procuramos dejar el ego a un lado.</p>
 </section>
 
-<h2>Conózcanos</h2>
-<div class="buttons compact">
-<a class="button secondary toggle" href="#values">Nuestros valores</a>
-<a class="button secondary toggle" href="#community">Comunidad</a>
-<a class="button secondary toggle" href="#moving">Mudarse a Jena</a>
-</div>
-<section class="toggle-panel" id="values">
-<h3>Nuestros valores</h3>
-<p>Nuestros valores son principios orientativos ante la incertidumbre, no reglas rígidas:</p>
+<h2 id="more">Más sobre nosotros</h2>
 <ul>
-<li>Comunicación atenta, amable y honesta</li>
-<li>Celebrarnos y apoyarnos mutuamente</li>
-<li>Valorar la diversidad</li>
-<li>Aprender del fracaso</li>
-<li>Nuestra postura sobre la inteligencia artificial</li>
-<li>Dónde publicamos y por qué</li>
+<li><a href="/es/values/">Nuestros valores</a>: cómo trabajamos juntos</li>
+<li><a href="/es/community/">Comunidad</a>: nuestra sede institucional y nuestras contribuciones</li>
+<li><a href="/es/moving_to_jena/">Mudarse a Jena</a></li>
 </ul>
-<p><a href="/es/values/">Leer nuestros valores →</a></p>
-</section>
-<section class="toggle-panel" id="community">
-<h3>Comunidad</h3>
-<p>Nuestra sede institucional y nuestras contribuciones actuales:</p>
-<ul>
-<li>Workshop on Machine Learning in Clinical Neuroimaging (MLCN) en MICCAI</li>
-<li>Congreso del ECNP y ECNP Network on AI in Mental Health</li>
-<li>ELLIS Unit Jena</li>
-<li>Digital Academy de la Universidad Friedrich Schiller de Jena</li>
-<li>Centro Alemán de Salud Mental (DZPG), sede de Jena</li>
-</ul>
-<p><a href="/es/community/">Más sobre nuestra comunidad →</a></p>
-</section>
-<section class="toggle-panel" id="moving">
-<h3>Mudarse a Jena</h3>
-<p>Una guía personal de Thomas Wolfers sobre los siguientes temas:</p>
-<ul>
-<li>Entorno de investigación</li>
-<li>Primeros pasos</li>
-<li>Qué hacer en Jena y sus alrededores</li>
-<li>Buscar vivienda</li>
-<li>Idioma</li>
-<li>Ingresos y coste de vida</li>
-<li>Protección social</li>
-<li>Familia y cuidado infantil</li>
-<li>Vacaciones</li>
-</ul>
-<p><a href="/es/moving_to_jena/">Leer la guía →</a></p>
-</section>
 

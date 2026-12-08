@@ -37,51 +37,10 @@ description: "फ्रेडरिक शिलर विश्वविद्�
 <p>समय और विषय के साथ दक्षताएँ बदलती रहती हैं, इसलिए मार्गदर्शक और विद्यार्थी का संबंध स्थिर नहीं, बल्कि गतिशील होता है। हम कोशिश करते हैं कि इसमें अहं आड़े न आए।</p>
 </section>
 
-<h2>हमें जानिए</h2>
-<div class="buttons compact">
-<a class="button secondary toggle" href="#values">हमारे मूल्य</a>
-<a class="button secondary toggle" href="#community">समुदाय</a>
-<a class="button secondary toggle" href="#moving">येना आकर बसना</a>
-</div>
-<section class="toggle-panel" id="values">
-<h3>हमारे मूल्य</h3>
-<p>हमारे मूल्य अनिश्चितता के बीच मार्गदर्शक सिद्धांत हैं, कठोर नियम नहीं:</p>
+<h2 id="more">हमारे बारे में और जानें</h2>
 <ul>
-<li>सजग, सहृदय और ईमानदार संवाद</li>
-<li>एक-दूसरे की उपलब्धियों पर ख़ुशी और आपसी सहयोग</li>
-<li>विविधता को अपनाना</li>
-<li>असफलता से सीखना</li>
-<li>कृत्रिम बुद्धिमत्ता पर हमारा दृष्टिकोण</li>
-<li>हम कहाँ प्रकाशित करते हैं और क्यों</li>
+<li><a href="/hi/values/">हमारे मूल्य</a>: हम साथ मिलकर कैसे काम करते हैं</li>
+<li><a href="/hi/community/">समुदाय</a>: हमारा संस्थागत आधार और हमारा योगदान</li>
+<li><a href="/hi/moving_to_jena/">येना आकर बसना</a></li>
 </ul>
-<p><a href="/hi/values/">हमारे मूल्य पढ़ें →</a></p>
-</section>
-<section class="toggle-panel" id="community">
-<h3>समुदाय</h3>
-<p>हमारा संस्थागत घर और हमारे वर्तमान योगदान:</p>
-<ul>
-<li>MICCAI में Workshop on Machine Learning in Clinical Neuroimaging (MLCN)</li>
-<li>ECNP कांग्रेस और ECNP Network on AI in Mental Health</li>
-<li>ELLIS Unit Jena</li>
-<li>फ्रेडरिक शिलर विश्वविद्यालय, येना की Digital Academy</li>
-<li>जर्मन मानसिक स्वास्थ्य केंद्र (DZPG), येना स्थल</li>
-</ul>
-<p><a href="/hi/community/">हमारे समुदाय के बारे में और पढ़ें →</a></p>
-</section>
-<section class="toggle-panel" id="moving">
-<h3>येना आकर बसना</h3>
-<p>Thomas Wolfers की एक निजी मार्गदर्शिका, इन विषयों पर:</p>
-<ul>
-<li>शोध का वातावरण</li>
-<li>शुरुआत</li>
-<li>येना और आसपास क्या करें</li>
-<li>घर ढूँढना</li>
-<li>भाषा</li>
-<li>आय और रहने का ख़र्च</li>
-<li>सामाजिक सुरक्षा</li>
-<li>परिवार और बच्चों की देखभाल</li>
-<li>छुट्टियाँ</li>
-</ul>
-<p><a href="/hi/moving_to_jena/">मार्गदर्शिका पढ़ें →</a></p>
-</section>
 

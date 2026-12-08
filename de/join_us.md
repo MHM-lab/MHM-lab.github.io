@@ -37,51 +37,10 @@ description: "Offene Stellen, Abschlussarbeiten und Praktika im Labor für Menta
 <p>Kompetenzen verändern sich mit der Zeit und je nach Thema. Deshalb ist die Beziehung zwischen Mentor und Mentee dynamisch, nicht festgelegt. Wir versuchen, das Ego dabei außen vor zu lassen.</p>
 </section>
 
-<h2>Lernen Sie uns kennen</h2>
-<div class="buttons compact">
-<a class="button secondary toggle" href="#values">Unsere Werte</a>
-<a class="button secondary toggle" href="#community">Community</a>
-<a class="button secondary toggle" href="#moving">Umzug nach Jena</a>
-</div>
-<section class="toggle-panel" id="values">
-<h3>Unsere Werte</h3>
-<p>Unsere Werte sind Leitlinien unter Unsicherheit, keine starren Regeln:</p>
+<h2 id="more">Mehr über uns</h2>
 <ul>
-<li>Aufmerksam, freundlich und ehrlich kommunizieren</li>
-<li>Einander feiern und unterstützen</li>
-<li>Vielfalt leben</li>
-<li>Aus Fehlern lernen</li>
-<li>Unsere Haltung zu künstlicher Intelligenz</li>
-<li>Wo wir publizieren und warum</li>
+<li><a href="/de/values/">Unsere Werte</a>: wie wir zusammenarbeiten</li>
+<li><a href="/de/community/">Community</a>: unser institutionelles Zuhause und unsere Beiträge</li>
+<li><a href="/de/moving_to_jena/">Umzug nach Jena</a></li>
 </ul>
-<p><a href="/de/values/">Zu unseren Werten →</a></p>
-</section>
-<section class="toggle-panel" id="community">
-<h3>Community</h3>
-<p>Unsere institutionelle Heimat und unsere aktuellen Beiträge:</p>
-<ul>
-<li>Workshop on Machine Learning in Clinical Neuroimaging (MLCN) auf der MICCAI</li>
-<li>ECNP-Kongress und ECNP Network on AI in Mental Health</li>
-<li>ELLIS Unit Jena</li>
-<li>Digital Academy der Friedrich-Schiller-Universität Jena</li>
-<li>Deutsches Zentrum für Psychische Gesundheit (DZPG), Standort Jena</li>
-</ul>
-<p><a href="/de/community/">Mehr zu unserer Community →</a></p>
-</section>
-<section class="toggle-panel" id="moving">
-<h3>Umzug nach Jena</h3>
-<p>Ein persönlicher Leitfaden von Thomas Wolfers zu diesen Themen:</p>
-<ul>
-<li>Forschungsumfeld</li>
-<li>Ankommen</li>
-<li>Freizeit in und um Jena</li>
-<li>Wohnungssuche</li>
-<li>Sprache</li>
-<li>Einkommen und Lebenshaltungskosten</li>
-<li>Soziale Absicherung</li>
-<li>Familie und Kinderbetreuung</li>
-<li>Urlaub</li>
-</ul>
-<p><a href="/de/moving_to_jena/">Zum Leitfaden →</a></p>
-</section>
 

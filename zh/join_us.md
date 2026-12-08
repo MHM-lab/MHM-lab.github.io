@@ -37,51 +37,10 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 <p>能力会随着时间和课题而变化，因此导师与学生之间的关系是动态的，而不是固定不变的。我们尽量放下自我，不让它影响这种关系。</p>
 </section>
 
-<h2>了解我们</h2>
-<div class="buttons compact">
-<a class="button secondary toggle" href="#values">我们的价值观</a>
-<a class="button secondary toggle" href="#community">学术社区</a>
-<a class="button secondary toggle" href="#moving">移居耶拿</a>
-</div>
-<section class="toggle-panel" id="values">
-<h3>我们的价值观</h3>
-<p>我们的价值观是不确定情境下的指导原则，而不是僵化的规则：</p>
+<h2 id="more">更多了解我们</h2>
 <ul>
-<li>用心、友善、坦诚地沟通</li>
-<li>彼此庆贺，相互支持</li>
-<li>拥抱多元</li>
-<li>从失败中学习</li>
-<li>我们对人工智能的立场</li>
-<li>我们在哪里发表论文，以及为什么</li>
+<li><a href="/zh/values/">我们的价值观</a>：我们如何共事</li>
+<li><a href="/zh/community/">学术社区</a>：我们的机构归属与学术贡献</li>
+<li><a href="/zh/moving_to_jena/">移居耶拿</a></li>
 </ul>
-<p><a href="/zh/values/">阅读我们的价值观 →</a></p>
-</section>
-<section class="toggle-panel" id="community">
-<h3>学术社区</h3>
-<p>我们所在的机构，以及我们目前的贡献：</p>
-<ul>
-<li>MICCAI 会议的 Workshop on Machine Learning in Clinical Neuroimaging（MLCN）</li>
-<li>ECNP 大会与 ECNP Network on AI in Mental Health</li>
-<li>ELLIS Unit Jena</li>
-<li>耶拿大学 Digital Academy</li>
-<li>德国心理健康中心（DZPG）耶拿站点</li>
-</ul>
-<p><a href="/zh/community/">进一步了解我们的学术社区 →</a></p>
-</section>
-<section class="toggle-panel" id="moving">
-<h3>移居耶拿</h3>
-<p>Thomas Wolfers 撰写的一份个人指南，内容包括：</p>
-<ul>
-<li>科研环境</li>
-<li>初来乍到</li>
-<li>耶拿及周边的休闲活动</li>
-<li>寻找住房</li>
-<li>语言</li>
-<li>收入与生活成本</li>
-<li>社会保障</li>
-<li>家庭与托育</li>
-<li>假期</li>
-</ul>
-<p><a href="/zh/moving_to_jena/">阅读指南 →</a></p>
-</section>
 

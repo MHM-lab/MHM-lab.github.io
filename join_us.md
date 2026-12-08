@@ -36,51 +36,10 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 <p>Competences change with time and topic, so the relationship between mentor and student is dynamic, not fixed. We aim to keep ego out of it.</p>
 </section>
 
-<h2>Get to know us</h2>
-<div class="buttons compact">
-<a class="button secondary toggle" href="#values">Our values</a>
-<a class="button secondary toggle" href="#community">Community</a>
-<a class="button secondary toggle" href="#moving">Moving to Jena</a>
-</div>
-<section class="toggle-panel" id="values">
-<h3>Our values</h3>
-<p>Our values are guiding principles under uncertainty, not rigid rules:</p>
+<h2 id="more">More about us</h2>
 <ul>
-<li>Attentive, kind, and honest communication</li>
-<li>Celebrate and support each other</li>
-<li>Embrace diversity</li>
-<li>Learn from failure</li>
-<li>Statement on artificial intelligence</li>
-<li>Where we publish and why</li>
+<li><a href="/values/">Our values</a>: how we work together</li>
+<li><a href="/community/">Community</a>: our institutional home and contributions</li>
+<li><a href="/moving_to_jena/">Moving to Jena</a></li>
 </ul>
-<p><a href="/values/">Read our values →</a></p>
-</section>
-<section class="toggle-panel" id="community">
-<h3>Community</h3>
-<p>Our institutional home and our current contributions:</p>
-<ul>
-<li>Workshop on Machine Learning in Clinical Neuroimaging (MLCN) at MICCAI</li>
-<li>ECNP Congress and ECNP Network on AI in Mental Health</li>
-<li>ELLIS Unit Jena</li>
-<li>Digital Academy at Friedrich Schiller University Jena</li>
-<li>German Center for Mental Health (DZPG), Jena site</li>
-</ul>
-<p><a href="/community/">Read more about our community →</a></p>
-</section>
-<section class="toggle-panel" id="moving">
-<h3>Moving to Jena</h3>
-<p>A personal guide by Thomas Wolfers, covering:</p>
-<ul>
-<li>Research environment</li>
-<li>Getting started</li>
-<li>Things to do in and around Jena</li>
-<li>Finding an apartment</li>
-<li>Language</li>
-<li>Income and living costs</li>
-<li>Social support</li>
-<li>Family and childcare</li>
-<li>Vacation</li>
-</ul>
-<p><a href="/moving_to_jena/">Read the guide →</a></p>
-</section>
 
