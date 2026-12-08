@@ -14,14 +14,14 @@
     Dieser Kurs **führt in die Grundlagen der Inferenz auf der Ebene des Individuums in der Forschung
     zur psychischen Gesundheit ein**, mit Schwerpunkt auf normativer Modellierung.
   details: >-
-    Fourteen lectures in five parts, from the clinical picture of bipolar disorder and schizophrenia and
+    Fourteen sessions in five parts, from the clinical picture of bipolar disorder and schizophrenia and
     a discussion of Kay Redfield Jamison's *An Unquiet Mind*, through structural and functional brain
     biomarkers, to normative modeling and the lab's newest work. Sessions run weekly through the
     semester and combine lectures, discussions and hands-on Python workshops. For a grade: active participation, a presentation and a
     written reflection. Course overview, schedule and readings:
     [course homepage](https://mhm-lab.github.io/parsing-individual-differences/).
   details_de: >-
-    Vierzehn Vorlesungen in fünf Teilen: vom klinischen Bild der bipolaren Störung und der Schizophrenie
+    Vierzehn Sitzungen in fünf Teilen: vom klinischen Bild der bipolaren Störung und der Schizophrenie
     und einer Diskussion von Kay Redfield Jamisons *An Unquiet Mind* über strukturelle und funktionelle
     Biomarker des Gehirns bis zur normativen Modellierung und den neuesten Arbeiten des Labors. Die
     wöchentlichen Sitzungen über das Semester verbinden Vorlesungen, Diskussionen und praktische Python-Workshops. Für eine Note:
@@ -31,22 +31,22 @@
   teaser_zh: >-
     本课程**介绍心理健康研究中个体层面推断的基础**，重点讲授常模建模。
   details_zh: >-
-    课程共十四讲，分为五个部分：从双相障碍与精神分裂症的临床表现，以及围绕 Kay Redfield Jamison 的 *An Unquiet Mind* 展开的讨论，到结构与功能脑生物标志物，再到常模建模和实验室的最新研究。课程在整个学期每周进行，结合讲授、讨论和 Python 实践工作坊。如需获得成绩：课堂参与、一次课堂报告和一篇书面反思。课程概览、日程与阅读材料：[课程主页](https://mhm-lab.github.io/parsing-individual-differences/)。
+    课程共十四次课，分为五个部分：从双相障碍与精神分裂症的临床表现，以及围绕 Kay Redfield Jamison 的 *An Unquiet Mind* 展开的讨论，到结构与功能脑生物标志物，再到常模建模和实验室的最新研究。课程在整个学期每周进行，结合讲授、讨论和 Python 实践工作坊。如需获得成绩：课堂参与、一次课堂报告和一篇书面反思。课程概览、日程与阅读材料：[课程主页](https://mhm-lab.github.io/parsing-individual-differences/)。
   when_hi: शीतकालीन सत्र · पूरे सत्र में साप्ताहिक
   teaser_hi: >-
     यह पाठ्यक्रम **मानसिक स्वास्थ्य में व्यक्ति-स्तरीय अनुमान (इन्फ़रेंस) की बुनियादी बातों से परिचय कराता है**, जिसमें नॉर्मेटिव मॉडलिंग पर विशेष ध्यान है।
   details_hi: >-
-    पाँच भागों में चौदह व्याख्यान: बाइपोलर डिसऑर्डर और स्किज़ोफ़्रेनिया की नैदानिक तस्वीर और Kay Redfield Jamison की *An Unquiet Mind* पर चर्चा से लेकर, मस्तिष्क के संरचनात्मक और कार्यात्मक बायोमार्कर, और फिर नॉर्मेटिव मॉडलिंग तथा लैब के नवीनतम शोध तक। पूरे सत्र में चलने वाली साप्ताहिक कक्षाओं में व्याख्यान, चर्चा और Python पर व्यावहारिक वर्कशॉप शामिल हैं। ग्रेड के लिए: सक्रिय भागीदारी, एक प्रस्तुति और एक लिखित चिंतन। पाठ्यक्रम का परिचय, कार्यक्रम और पठन सामग्री: [पाठ्यक्रम होमपेज](https://mhm-lab.github.io/parsing-individual-differences/)।
+    पाँच भागों में चौदह कक्षाएँ: बाइपोलर डिसऑर्डर और स्किज़ोफ़्रेनिया की नैदानिक तस्वीर और Kay Redfield Jamison की *An Unquiet Mind* पर चर्चा से लेकर, मस्तिष्क के संरचनात्मक और कार्यात्मक बायोमार्कर, और फिर नॉर्मेटिव मॉडलिंग तथा लैब के नवीनतम शोध तक। पूरे सत्र में चलने वाली साप्ताहिक कक्षाओं में व्याख्यान, चर्चा और Python पर व्यावहारिक वर्कशॉप शामिल हैं। ग्रेड के लिए: सक्रिय भागीदारी, एक प्रस्तुति और एक लिखित चिंतन। पाठ्यक्रम का परिचय, कार्यक्रम और पठन सामग्री: [पाठ्यक्रम होमपेज](https://mhm-lab.github.io/parsing-individual-differences/)।
   when_es: Semestre de invierno · semanal durante todo el semestre
   teaser_es: >-
     Este curso **presenta los fundamentos de la inferencia a nivel individual en salud mental**, con especial atención al modelado normativo.
   details_es: >-
-    Catorce clases en cinco partes: desde el cuadro clínico del trastorno bipolar y la esquizofrenia y un debate sobre *An Unquiet Mind* (*Una mente inquieta*) de Kay Redfield Jamison, pasando por los biomarcadores cerebrales estructurales y funcionales, hasta el modelado normativo y el trabajo más reciente del laboratorio. Las sesiones semanales, a lo largo de todo el semestre, combinan clases, debates y talleres prácticos de Python. Para obtener una calificación: participación activa, una presentación y una reflexión escrita. Resumen del curso, calendario y lecturas: [página del curso](https://mhm-lab.github.io/parsing-individual-differences/).
+    Catorce sesiones en cinco partes: desde el cuadro clínico del trastorno bipolar y la esquizofrenia y un debate sobre *An Unquiet Mind* (*Una mente inquieta*) de Kay Redfield Jamison, pasando por los biomarcadores cerebrales estructurales y funcionales, hasta el modelado normativo y el trabajo más reciente del laboratorio. Las sesiones semanales, a lo largo de todo el semestre, combinan clases, debates y talleres prácticos de Python. Para obtener una calificación: participación activa, una presentación y una reflexión escrita. Resumen del curso, calendario y lecturas: [página del curso](https://mhm-lab.github.io/parsing-individual-differences/).
   when_fr: Semestre d’hiver · chaque semaine tout au long du semestre
   teaser_fr: >-
     Ce cours **présente les fondements de l’inférence à l’échelle individuelle en santé mentale**, en mettant l’accent sur la modélisation normative.
   details_fr: >-
-    Quatorze cours en cinq parties : du tableau clinique du trouble bipolaire et de la schizophrénie, avec une discussion de *An Unquiet Mind* de Kay Redfield Jamison, aux biomarqueurs cérébraux structurels et fonctionnels, jusqu’à la modélisation normative et aux travaux les plus récents du laboratoire. Les séances hebdomadaires, tout au long du semestre, associent cours, discussions et ateliers pratiques en Python. Pour obtenir une note : participation active, un exposé et une réflexion écrite. Présentation du cours, programme et lectures : [page du cours](https://mhm-lab.github.io/parsing-individual-differences/).
+    Quatorze séances en cinq parties : du tableau clinique du trouble bipolaire et de la schizophrénie, avec une discussion de *An Unquiet Mind* de Kay Redfield Jamison, aux biomarqueurs cérébraux structurels et fonctionnels, jusqu’à la modélisation normative et aux travaux les plus récents du laboratoire. Les séances hebdomadaires, tout au long du semestre, associent cours, discussions et ateliers pratiques en Python. Pour obtenir une note : participation active, un exposé et une réflexion écrite. Présentation du cours, programme et lectures : [page du cours](https://mhm-lab.github.io/parsing-individual-differences/).
 
 - id: fifty-ideas
   title: "Influential Ideas in Neuroscience, Psychology & Machine Learning"
