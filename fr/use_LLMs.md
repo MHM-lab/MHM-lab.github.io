@@ -3,12 +3,15 @@ permalink: /fr/use_LLMs/
 lang: fr
 title: "Utilisation des LLM"
 description: "Comment le laboratoire Mental Health Mapping utilise les grands modèles de langage dans les études, les publications et l’évaluation par les pairs."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /values/
+back_title: Valeurs
 ---
 
 Les grands modèles de langage (Large Language Models, LLM) peuvent être utiles pour structurer des idées ou améliorer un texte. Ils soulèvent en même temps des questions importantes d’intégrité scientifique, de transparence et de responsabilité.
 
-Nous adoptons une position équilibrée. Les LLM aident à relire et corriger des textes, à esquisser des idées, à programmer et à bien d’autres choses, et ils réduisent les obstacles pour les chercheurs dont l’anglais n’est pas la langue maternelle. Ils aident aussi à faire face aux exigences croissantes qui pèsent sur les chercheurs : les grandes conférences reçoivent désormais plus de 20 000 soumissions, ce qui rend la charge d’évaluation extrêmement lourde. Dans notre laboratoire, les LLM sont limités à des tâches de révision et de soutien. Plus précisément :
+Les LLM aident à relire et corriger des textes, à esquisser des idées, à programmer et à bien d’autres choses, et ils réduisent les obstacles pour les chercheurs dont l’anglais n’est pas la langue maternelle. Ils aident aussi face à des charges de travail lourdes comme l’évaluation par les pairs : les grandes conférences reçoivent désormais plus de 20 000 soumissions. Dans notre laboratoire, les LLM sont limités à des tâches de révision et de soutien. Plus précisément :
 
 ## Étudiants et doctorants
 

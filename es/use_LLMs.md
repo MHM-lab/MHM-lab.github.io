@@ -3,12 +3,15 @@ permalink: /es/use_LLMs/
 lang: es
 title: "Uso de LLM"
 description: "Cómo utiliza el laboratorio Mental Health Mapping los grandes modelos de lenguaje en los estudios, las publicaciones y la revisión por pares."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /values/
+back_title: Valores
 ---
 
 Los grandes modelos de lenguaje (*large language models*, LLM) pueden ser útiles para estructurar ideas o pulir la redacción. Al mismo tiempo, plantean cuestiones importantes de integridad académica, transparencia y responsabilidad.
 
-Adoptamos una postura equilibrada. Los LLM ayudan a editar textos, esbozar ideas, programar y mucho más, y reducen las barreras para quienes investigan y no tienen el inglés como primera lengua. También ayudan a gestionar las crecientes exigencias que recaen sobre los investigadores: los grandes congresos reciben ya más de 20 000 contribuciones, lo que eleva enormemente la carga de revisión. En nuestro laboratorio, el uso de LLM se limita a tareas de edición y de apoyo. En concreto:
+Los LLM ayudan a editar textos, esbozar ideas, programar y mucho más, y reducen las barreras para quienes investigan y no tienen el inglés como primera lengua. También ayudan con cargas de trabajo elevadas como la revisión por pares: los grandes congresos reciben ya más de 20 000 contribuciones. En nuestro laboratorio, el uso de LLM se limita a tareas de edición y de apoyo. En concreto:
 
 ## Estudiantes y doctorandos
 

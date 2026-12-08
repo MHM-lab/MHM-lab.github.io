@@ -2,12 +2,15 @@
 permalink: /use_LLMs/
 title: "Use of LLMs"
 description: "How the laboratory for Mental Health Mapping uses large language models in studies, publications, and peer review."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /values/
+back_title: Values
 ---
 
 Large Language Models (LLMs) can be useful for structuring ideas or refining language. At the same time, they raise important questions of academic integrity, transparency, and accountability.
 
-We take a balanced view. LLMs help with editing, sketching ideas, coding, and more, and they reduce barriers for researchers whose first language is not English. They also help manage growing demands on researchers: major conferences now receive 20,000+ submissions, making review workloads extremely high. In our lab, LLMs are limited to editing and support roles. Specifically:
+LLMs help with editing, sketching ideas, coding, and more, and they reduce barriers for researchers whose first language is not English. They also help with heavy workloads such as peer review: major conferences now receive more than 20,000 submissions. In our lab, LLMs are limited to editing and support roles. Specifically:
 
 ## Students and PhD candidates
 

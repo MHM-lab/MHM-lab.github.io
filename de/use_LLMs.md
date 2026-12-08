@@ -3,12 +3,15 @@ permalink: /de/use_LLMs/
 lang: de
 title: "Nutzung von LLMs"
 description: "Wie das Labor für Mental Health Mapping große Sprachmodelle in Studium, Publikationen und Peer Review einsetzt."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /values/
+back_title: Werte
 ---
 
 Große Sprachmodelle (Large Language Models, LLMs) können hilfreich sein, um Ideen zu strukturieren oder Texte sprachlich zu verbessern. Gleichzeitig werfen sie wichtige Fragen zu wissenschaftlicher Integrität, Transparenz und Verantwortlichkeit auf.
 
-Wir vertreten eine ausgewogene Haltung. LLMs helfen beim Redigieren, beim Skizzieren von Ideen, beim Programmieren und mehr, und sie senken Hürden für Forschende, deren Erstsprache nicht Englisch ist. Sie helfen auch, mit den wachsenden Anforderungen an Forschende umzugehen: Große Konferenzen erhalten inzwischen mehr als 20.000 Einreichungen, was die Begutachtungslast enorm erhöht. In unserem Labor beschränkt sich der Einsatz von LLMs auf redaktionelle und unterstützende Aufgaben. Im Einzelnen:
+LLMs helfen beim Redigieren, beim Skizzieren von Ideen, beim Programmieren und mehr, und sie senken Hürden für Forschende, deren Erstsprache nicht Englisch ist. Sie helfen auch bei hoher Arbeitslast wie der Begutachtung: Große Konferenzen erhalten inzwischen mehr als 20.000 Einreichungen. In unserem Labor beschränkt sich der Einsatz von LLMs auf redaktionelle und unterstützende Aufgaben. Im Einzelnen:
 
 ## Studierende und Promovierende
 
