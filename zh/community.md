@@ -4,7 +4,9 @@ lang: zh
 nav_parent: /join_us/
 title: "学术社区"
 description: "Mental Health Mapping 实验室目前为耶拿及更广泛的学术社区所作的贡献。"
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 我们所在的机构，以及我们为更广泛的学术社区所作的贡献。如有问题或需求，欢迎通过[电子邮件](mailto:dr.thomas.wolfers@gmail.com)与我们联系。

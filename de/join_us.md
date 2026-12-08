@@ -21,6 +21,7 @@ description: "Offene Stellen, Abschlussarbeiten und Praktika im Labor für Menta
 <a class="button secondary toggle" href="#students">Abschlussarbeiten &amp; Praktika</a>
 <a class="button secondary toggle" href="#learn">Wie wir lernen</a>
 <a class="button secondary toggle" href="#mentorship">Mentoring</a>
+<a class="button secondary page-link" href="/de/values/">Unsere Werte</a>
 </div>
 <section class="toggle-panel" id="students">
 <h3>Master- und Bachelorstudierende</h3>
@@ -37,10 +38,9 @@ description: "Offene Stellen, Abschlussarbeiten und Praktika im Labor für Menta
 <p>Kompetenzen verändern sich mit der Zeit und je nach Thema. Deshalb ist die Beziehung zwischen Mentor und Mentee dynamisch, nicht festgelegt. Wir versuchen, das Ego dabei außen vor zu lassen.</p>
 </section>
 
-<h2 id="more">Mehr über uns</h2>
-<ul>
-<li><a href="/de/values/">Unsere Werte</a>: wie wir zusammenarbeiten</li>
-<li><a href="/de/community/">Community</a>: unser institutionelles Zuhause und unsere Beiträge</li>
-<li><a href="/de/moving_to_jena/">Umzug nach Jena</a></li>
-</ul>
+<h2 id="more">Community und Leben in Jena</h2>
+<div class="buttons compact">
+<a class="button secondary page-link" href="/de/community/">Community</a>
+<a class="button secondary page-link" href="/de/moving_to_jena/">Umzug nach Jena</a>
+</div>
 

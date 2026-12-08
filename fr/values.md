@@ -4,7 +4,9 @@ lang: fr
 nav_parent: /join_us/
 title: "Valeurs"
 description: "Les valeurs qui guident le laboratoire Mental Health Mapping : communication, soutien mutuel, diversité, apprendre de ses échecs et intelligence artificielle responsable."
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 Nous sommes tous différents et imparfaits : nous échouons, nous nous méprenons sur le contexte et il nous arrive de ne pas respecter nos propres exigences. Cela fait partie de la condition humaine. La faillibilité humaine est donc à la fois la raison pour laquelle les valeurs échouent et la raison pour laquelle nous en avons besoin. Nos valeurs sont des principes qui nous guident dans l’incertitude, et non des règles rigides.

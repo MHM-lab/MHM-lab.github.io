@@ -21,6 +21,7 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 <a class="button secondary toggle" href="#students">Tesis y prácticas</a>
 <a class="button secondary toggle" href="#learn">Cómo aprendemos</a>
 <a class="button secondary toggle" href="#mentorship">Mentoría</a>
+<a class="button secondary page-link" href="/es/values/">Nuestros valores</a>
 </div>
 <section class="toggle-panel" id="students">
 <h3>Estudiantes de máster y de grado</h3>
@@ -37,10 +38,9 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 <p>Las competencias cambian con el tiempo y según el tema, por lo que la relación entre mentor y estudiante es dinámica, no fija. Procuramos dejar el ego a un lado.</p>
 </section>
 
-<h2 id="more">Más sobre nosotros</h2>
-<ul>
-<li><a href="/es/values/">Nuestros valores</a>: cómo trabajamos juntos</li>
-<li><a href="/es/community/">Comunidad</a>: nuestra sede institucional y nuestras contribuciones</li>
-<li><a href="/es/moving_to_jena/">Mudarse a Jena</a></li>
-</ul>
+<h2 id="more">Comunidad y vida en Jena</h2>
+<div class="buttons compact">
+<a class="button secondary page-link" href="/es/community/">Comunidad</a>
+<a class="button secondary page-link" href="/es/moving_to_jena/">Mudarse a Jena</a>
+</div>
 

@@ -314,3 +314,9 @@ details.section-card { padding-bottom: 1.1rem; }
 /* First author under the paper title in the publication list */
 .pub-author { color: var(--muted); font-size: 0.92rem; margin: 0.1rem 0 0.35rem; }
 .pub .pub-title:has(+ .pub-author) { margin-bottom: 0; }
+
+/* "Back to Join Us" button at the end of Values, Community and Moving to Jena */
+.back-link { margin-top: 2rem; }
+
+/* Buttons on Join Us that open another page (not a panel) get an arrow */
+.page-link::after { content: " →"; }

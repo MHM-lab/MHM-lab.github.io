@@ -4,7 +4,9 @@ lang: zh
 nav_parent: /join_us/
 title: "价值观"
 description: "指导 Mental Health Mapping 实验室的价值观：沟通、相互支持、多元、从失败中学习，以及负责任的人工智能。"
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 我们每个人都各不相同，也都不完美：我们会失败，会误判情境，偶尔也会违背自己定下的标准。这是人之常情。因此，人的不完美既是价值观会失效的原因，也是我们需要价值观的原因。我们的价值观是不确定情境下的指导原则，而不是僵化的规则。

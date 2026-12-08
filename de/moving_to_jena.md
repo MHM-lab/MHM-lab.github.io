@@ -3,7 +3,10 @@ permalink: /de/moving_to_jena/
 lang: de
 title: "Umzug nach Jena"
 description: "Ein persönlicher Leitfaden für den Umzug nach Jena: Forschungsumfeld, Wohnen, Sprache, Lebenshaltungskosten und Unterstützung für Familien."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /join_us/
+back_title: Join Us
 ---
 
 <p class="byline">Ein persönlicher Leitfaden von Thomas Wolfers.</p>

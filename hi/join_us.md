@@ -21,6 +21,7 @@ description: "फ्रेडरिक शिलर विश्वविद्�
 <a class="button secondary toggle" href="#students">थीसिस और इंटर्नशिप</a>
 <a class="button secondary toggle" href="#learn">हम कैसे सीखते हैं</a>
 <a class="button secondary toggle" href="#mentorship">मार्गदर्शन</a>
+<a class="button secondary page-link" href="/hi/values/">हमारे मूल्य</a>
 </div>
 <section class="toggle-panel" id="students">
 <h3>मास्टर्स और बैचलर्स के विद्यार्थी</h3>
@@ -37,10 +38,9 @@ description: "फ्रेडरिक शिलर विश्वविद्�
 <p>समय और विषय के साथ दक्षताएँ बदलती रहती हैं, इसलिए मार्गदर्शक और विद्यार्थी का संबंध स्थिर नहीं, बल्कि गतिशील होता है। हम कोशिश करते हैं कि इसमें अहं आड़े न आए।</p>
 </section>
 
-<h2 id="more">हमारे बारे में और जानें</h2>
-<ul>
-<li><a href="/hi/values/">हमारे मूल्य</a>: हम साथ मिलकर कैसे काम करते हैं</li>
-<li><a href="/hi/community/">समुदाय</a>: हमारा संस्थागत आधार और हमारा योगदान</li>
-<li><a href="/hi/moving_to_jena/">येना आकर बसना</a></li>
-</ul>
+<h2 id="more">समुदाय और येना में जीवन</h2>
+<div class="buttons compact">
+<a class="button secondary page-link" href="/hi/community/">समुदाय</a>
+<a class="button secondary page-link" href="/hi/moving_to_jena/">येना आकर बसना</a>
+</div>
 

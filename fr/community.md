@@ -4,7 +4,9 @@ lang: fr
 nav_parent: /join_us/
 title: "Communauté"
 description: "Contributions actuelles du laboratoire Mental Health Mapping à la communauté scientifique, à Iéna et au-delà."
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 Notre ancrage institutionnel et nos contributions à la communauté scientifique. Pour toute question ou demande, écrivez-nous par [e-mail](mailto:dr.thomas.wolfers@gmail.com).

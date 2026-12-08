@@ -3,7 +3,10 @@ permalink: /es/moving_to_jena/
 lang: es
 title: "Mudarse a Jena"
 description: "Una guía personal para mudarse a Jena: entorno de investigación, vivienda, idioma, coste de vida y apoyo a las familias."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /join_us/
+back_title: Join Us
 ---
 
 <p class="byline">Una guía personal de Thomas Wolfers.</p>

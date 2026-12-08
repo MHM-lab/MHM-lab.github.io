@@ -3,7 +3,10 @@ permalink: /hi/moving_to_jena/
 lang: hi
 title: "येना आकर बसना"
 description: "येना आकर बसने के लिए एक निजी मार्गदर्शिका: शोध का वातावरण, आवास, भाषा, रहने का ख़र्च और परिवारों के लिए सहायता।"
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /join_us/
+back_title: Join Us
 ---
 
 <p class="byline">Thomas Wolfers की एक निजी मार्गदर्शिका।</p>

@@ -4,7 +4,9 @@ lang: hi
 nav_parent: /join_us/
 title: "समुदाय"
 description: "येना और उससे आगे के वैज्ञानिक समुदाय में Mental Health Mapping प्रयोगशाला के वर्तमान योगदान।"
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 हमारा संस्थागत घर और व्यापक वैज्ञानिक समुदाय में हमारे योगदान। प्रश्नों या अनुरोधों के लिए हमें [ईमेल](mailto:dr.thomas.wolfers@gmail.com) करें।

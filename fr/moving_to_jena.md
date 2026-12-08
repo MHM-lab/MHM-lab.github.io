@@ -3,7 +3,10 @@ permalink: /fr/moving_to_jena/
 lang: fr
 title: "S’installer à Iéna"
 description: "Un guide personnel pour s’installer à Iéna : environnement de recherche, logement, langue, coût de la vie et soutien aux familles."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /join_us/
+back_title: Join Us
 ---
 
 <p class="byline">Un guide personnel rédigé par Thomas Wolfers.</p>

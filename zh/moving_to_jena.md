@@ -3,7 +3,10 @@ permalink: /zh/moving_to_jena/
 lang: zh
 title: "移居耶拿"
 description: "移居耶拿个人指南：科研环境、住房、语言、生活成本以及对家庭的支持。"
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /join_us/
+back_title: Join Us
 ---
 
 <p class="byline">Thomas Wolfers 撰写的一份个人指南。</p>

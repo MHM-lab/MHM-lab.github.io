@@ -21,6 +21,7 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 <a class="button secondary toggle" href="#students">毕业论文与实习</a>
 <a class="button secondary toggle" href="#learn">我们如何学习</a>
 <a class="button secondary toggle" href="#mentorship">指导关系</a>
+<a class="button secondary page-link" href="/zh/values/">我们的价值观</a>
 </div>
 <section class="toggle-panel" id="students">
 <h3>硕士生与本科生</h3>
@@ -37,10 +38,9 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 <p>能力会随着时间和课题而变化，因此导师与学生之间的关系是动态的，而不是固定不变的。我们尽量放下自我，不让它影响这种关系。</p>
 </section>
 
-<h2 id="more">更多了解我们</h2>
-<ul>
-<li><a href="/zh/values/">我们的价值观</a>：我们如何共事</li>
-<li><a href="/zh/community/">学术社区</a>：我们的机构归属与学术贡献</li>
-<li><a href="/zh/moving_to_jena/">移居耶拿</a></li>
-</ul>
+<h2 id="more">学术社区与耶拿生活</h2>
+<div class="buttons compact">
+<a class="button secondary page-link" href="/zh/community/">学术社区</a>
+<a class="button secondary page-link" href="/zh/moving_to_jena/">移居耶拿</a>
+</div>
 

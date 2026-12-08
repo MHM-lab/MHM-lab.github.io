@@ -20,6 +20,7 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 <a class="button secondary toggle" href="#students">Theses &amp; internships</a>
 <a class="button secondary toggle" href="#learn">How we learn</a>
 <a class="button secondary toggle" href="#mentorship">Mentorship</a>
+<a class="button secondary page-link" href="/values/">Our values</a>
 </div>
 <section class="toggle-panel" id="students">
 <h3>Master's and bachelor's students</h3>
@@ -36,10 +37,9 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 <p>Competences change with time and topic, so the relationship between mentor and student is dynamic, not fixed. We aim to keep ego out of it.</p>
 </section>
 
-<h2 id="more">More about us</h2>
-<ul>
-<li><a href="/values/">Our values</a>: how we work together</li>
-<li><a href="/community/">Community</a>: our institutional home and contributions</li>
-<li><a href="/moving_to_jena/">Moving to Jena</a></li>
-</ul>
+<h2 id="more">Community and life in Jena</h2>
+<div class="buttons compact">
+<a class="button secondary page-link" href="/community/">Community</a>
+<a class="button secondary page-link" href="/moving_to_jena/">Moving to Jena</a>
+</div>
 

@@ -21,6 +21,7 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 <a class="button secondary toggle" href="#students">Mémoires &amp; stages</a>
 <a class="button secondary toggle" href="#learn">Comment nous apprenons</a>
 <a class="button secondary toggle" href="#mentorship">Encadrement</a>
+<a class="button secondary page-link" href="/fr/values/">Nos valeurs</a>
 </div>
 <section class="toggle-panel" id="students">
 <h3>Étudiants en master et en licence</h3>
@@ -37,10 +38,9 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 <p>Les compétences évoluent avec le temps et selon les sujets. La relation entre encadrant et étudiant est donc dynamique, et non figée. Nous veillons à ce que l’ego n’y prenne pas de place.</p>
 </section>
 
-<h2 id="more">En savoir plus</h2>
-<ul>
-<li><a href="/fr/values/">Nos valeurs</a>: notre façon de travailler ensemble</li>
-<li><a href="/fr/community/">Communauté</a>: notre ancrage institutionnel et nos contributions</li>
-<li><a href="/fr/moving_to_jena/">S’installer à Iéna</a></li>
-</ul>
+<h2 id="more">Communauté et vie à Iéna</h2>
+<div class="buttons compact">
+<a class="button secondary page-link" href="/fr/community/">Communauté</a>
+<a class="button secondary page-link" href="/fr/moving_to_jena/">S’installer à Iéna</a>
+</div>
 

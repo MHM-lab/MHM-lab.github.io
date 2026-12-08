@@ -3,7 +3,9 @@ permalink: /community/
 nav_parent: /join_us/
 title: "Community"
 description: "Current contributions of the laboratory for Mental Health Mapping to the scientific community in Jena and beyond."
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 Our institutional home and our contributions to the wider scientific community. For questions or requests, get in touch by [email](mailto:dr.thomas.wolfers@gmail.com).

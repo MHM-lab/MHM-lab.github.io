@@ -4,7 +4,9 @@ lang: es
 nav_parent: /join_us/
 title: "Valores"
 description: "Los valores que guían al laboratorio Mental Health Mapping: comunicación, apoyo mutuo, diversidad, aprender del fracaso e inteligencia artificial responsable."
-sections: collapsible
+sections: cards
+back_to: /join_us/
+back_title: Join Us
 ---
 
 Todos somos distintos e imperfectos: fallamos, juzgamos mal el contexto y, a veces, incumplimos nuestras propias normas. Esto forma parte de ser humanos. Por eso, la falibilidad humana es a la vez la razón por la que los valores fallan y la razón por la que los necesitamos. Nuestros valores son principios orientativos ante la incertidumbre, no reglas rígidas.

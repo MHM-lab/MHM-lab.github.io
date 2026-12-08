@@ -2,7 +2,10 @@
 permalink: /moving_to_jena/
 title: "Moving to Jena"
 description: "A personal guide to moving to Jena: research environment, housing, language, living costs, and family support."
-sections: collapsible
+sections: cards
+nav_parent: /join_us/
+back_to: /join_us/
+back_title: Join Us
 ---
 
 <p class="byline">A personal guide by Thomas Wolfers.</p>
