@@ -62,7 +62,7 @@
     Dans la **partie I**, les étudiants lisent *An Unquiet Mind* de Kay Redfield Jamison, les mémoires d’une scientifique vivant avec un trouble bipolaire. Ils discutent de l’expérience vécue, de la représentation et de la diversité des formes que prennent les troubles de santé mentale, ce qui invite à dépasser une approche cas-témoins fondée sur les moyennes. La **partie II** présente des cadres conceptuels pour l’étude des différences individuelles, dont HiTOP, RDoC et la modélisation normative. À travers des cours magistraux et des discussions d’articles animées par les étudiants, ceux-ci examinent la cartographie des écarts, l’hétérogénéité, ainsi que les promesses et les limites de ces approches. Dans la **partie III**, les étudiants apprennent ce que sont les biomarqueurs et comment on les construit, écrivent des scripts Python pour extraire des biomarqueurs de données d’IRM fonctionnelle et estiment des modèles normatifs. Ils comprennent ainsi concrètement comment les scores d’écart individuels sont calculés et pourquoi ils sont devenus une mesure d’analyse centrale de la recherche actuelle en santé mentale. Pour les étudiants qui souhaitent obtenir une note, l’évaluation repose sur la participation active, un exposé et une réflexion écrite sur ce qu’ils ont appris pendant le cours.
 
 - id: fifty-ideas
-  title: "The 50 Most Influential Ideas in Neuroscience, Psychology & Machine Learning"
+  title: "Influential Ideas in Neuroscience, Psychology & Machine Learning"
   homepage: "https://mhm-lab.github.io/50-influential-ideas/"
   when: "Summer term · most Thursdays, 12:15–13:45"
   when_de: "Sommersemester · meist donnerstags, 12:15–13:45 Uhr"
@@ -73,32 +73,32 @@
     Dieser Kurs **gibt einen Überblick über die Ideen, die die moderne Neurowissenschaft geprägt haben,
     und zeichnet ihre Verbindungen zu Psychologie und maschinellem Lernen nach**.
   details: >-
-    Fourteen ideas, about eight from neuroscience, three from psychology and three from machine learning, each followed from its origin to its influence across fields. Sessions run as two 45-minute halves with a 15-minute break. For a grade: active participation and a written critical reflection on one research paper. Course overview, lecture plan and readings: [course homepage](https://mhm-lab.github.io/50-influential-ideas/).
+    Fourteen ideas, about eight from neuroscience, three from psychology and three from machine learning, each followed from its origin to its influence across fields. Sessions run as two 40-minute halves with a 10-minute break. For a grade: active participation and a written critical reflection on one research paper. Course overview, lecture plan and readings: [course homepage](https://mhm-lab.github.io/50-influential-ideas/).
   details_de: >-
-    Vierzehn Ideen, etwa acht aus der Neurowissenschaft, drei aus der Psychologie und drei aus dem maschinellen Lernen, jeweils von ihrem Ursprung bis zu ihrem Einfluss über Disziplinen hinweg verfolgt. Jede Sitzung besteht aus zwei Blöcken von 45 Minuten mit 15 Minuten Pause. Für eine Note: aktive Teilnahme und eine schriftliche kritische Reflexion über einen Forschungsartikel. Kursüberblick, Vorlesungsplan und Literatur: [Kurs-Homepage](https://mhm-lab.github.io/50-influential-ideas/).
+    Vierzehn Ideen, etwa acht aus der Neurowissenschaft, drei aus der Psychologie und drei aus dem maschinellen Lernen, jeweils von ihrem Ursprung bis zu ihrem Einfluss über Disziplinen hinweg verfolgt. Jede Sitzung besteht aus zwei Blöcken von 40 Minuten mit 10 Minuten Pause. Für eine Note: aktive Teilnahme und eine schriftliche kritische Reflexion über einen Forschungsartikel. Kursüberblick, Vorlesungsplan und Literatur: [Kurs-Homepage](https://mhm-lab.github.io/50-influential-ideas/).
   when_zh: >-
     夏季学期 · 大多数周四，12:15–13:45
   teaser_zh: >-
     本课程**梳理塑造现代神经科学的重要思想，并追溯它们与心理学和机器学习之间的联系**。
   details_zh: >-
-    十四个思想，约8个来自神经科学，3个来自心理学，3个来自机器学习，每个思想都从其起源追溯到其跨领域的影响。每次课分为两个45分钟的部分，中间休息15分钟。如需成绩：积极参与课堂，并就一篇研究论文撰写书面批判性反思。课程概览、讲座安排和阅读材料：[课程主页](https://mhm-lab.github.io/50-influential-ideas/)。
+    十四个思想，约8个来自神经科学，3个来自心理学，3个来自机器学习，每个思想都从其起源追溯到其跨领域的影响。每次课分为两个40分钟的部分，中间休息10分钟。如需成绩：积极参与课堂，并就一篇研究论文撰写书面批判性反思。课程概览、讲座安排和阅读材料：[课程主页](https://mhm-lab.github.io/50-influential-ideas/)。
   when_hi: >-
     ग्रीष्मकालीन सत्र · अधिकांश गुरुवार, 12:15–13:45
   teaser_hi: >-
     यह पाठ्यक्रम **उन विचारों का परिचय देता है जिन्होंने आधुनिक तंत्रिका विज्ञान को आकार दिया है, और मनोविज्ञान तथा मशीन लर्निंग से उनके संबंधों को सामने लाता है**।
   details_hi: >-
-    चौदह विचार, लगभग आठ तंत्रिका विज्ञान से, तीन मनोविज्ञान से और तीन मशीन लर्निंग से, हर विचार को उसकी उत्पत्ति से लेकर विभिन्न क्षेत्रों पर उसके प्रभाव तक देखा जाता है। हर सत्र 45-45 मिनट के दो भागों में होता है, बीच में 15 मिनट का विराम। ग्रेड के लिए: सक्रिय भागीदारी और किसी एक शोध-पत्र पर लिखित आलोचनात्मक चिंतन। पाठ्यक्रम का अवलोकन, व्याख्यान योजना और पठन सामग्री: [पाठ्यक्रम होमपेज](https://mhm-lab.github.io/50-influential-ideas/)।
+    चौदह विचार, लगभग आठ तंत्रिका विज्ञान से, तीन मनोविज्ञान से और तीन मशीन लर्निंग से, हर विचार को उसकी उत्पत्ति से लेकर विभिन्न क्षेत्रों पर उसके प्रभाव तक देखा जाता है। हर सत्र 40-40 मिनट के दो भागों में होता है, बीच में 10 मिनट का विराम। ग्रेड के लिए: सक्रिय भागीदारी और किसी एक शोध-पत्र पर लिखित आलोचनात्मक चिंतन। पाठ्यक्रम का अवलोकन, व्याख्यान योजना और पठन सामग्री: [पाठ्यक्रम होमपेज](https://mhm-lab.github.io/50-influential-ideas/)।
   when_es: >-
     Semestre de verano · la mayoría de los jueves, 12:15–13:45
   teaser_es: >-
     Este curso **repasa las ideas que han dado forma a la neurociencia moderna y traza sus conexiones con la psicología y el aprendizaje automático**.
   details_es: >-
-    Catorce ideas, aproximadamente ocho de la neurociencia, tres de la psicología y tres del aprendizaje automático, cada una seguida desde su origen hasta su influencia entre disciplinas. Cada sesión consta de dos bloques de 45 minutos con una pausa de 15 minutos. Para obtener calificación: participación activa y una reflexión crítica escrita sobre un artículo de investigación. Visión general, plan de clases y lecturas: [página del curso](https://mhm-lab.github.io/50-influential-ideas/).
+    Catorce ideas, aproximadamente ocho de la neurociencia, tres de la psicología y tres del aprendizaje automático, cada una seguida desde su origen hasta su influencia entre disciplinas. Cada sesión consta de dos bloques de 40 minutos con una pausa de 10 minutos. Para obtener calificación: participación activa y una reflexión crítica escrita sobre un artículo de investigación. Visión general, plan de clases y lecturas: [página del curso](https://mhm-lab.github.io/50-influential-ideas/).
   when_fr: Semestre d’été · la plupart des jeudis, de 12 h 15 à 13 h 45
   teaser_fr: >-
     Ce cours **passe en revue les idées qui ont façonné les neurosciences modernes et retrace leurs liens avec la psychologie et l’apprentissage automatique**.
   details_fr: >-
-    Quatorze idées, environ huit issues des neurosciences, trois de la psychologie et trois de l’apprentissage automatique, chacune suivie de son origine à son influence entre disciplines. Chaque séance se déroule en deux parties de 45 minutes séparées par une pause de 15 minutes. Pour obtenir une note : participation active et une réflexion critique écrite sur un article de recherche. Présentation du cours, programme et lectures : [site du cours](https://mhm-lab.github.io/50-influential-ideas/).
+    Quatorze idées, environ huit issues des neurosciences, trois de la psychologie et trois de l’apprentissage automatique, chacune suivie de son origine à son influence entre disciplines. Chaque séance se déroule en deux parties de 40 minutes séparées par une pause de 10 minutes. Pour obtenir une note : participation active et une réflexion critique écrite sur un article de recherche. Présentation du cours, programme et lectures : [site du cours](https://mhm-lab.github.io/50-influential-ideas/).
 - id: seminar
   title: "Seminar: Neuroscience and Machine Learning"
   when: "Summer & winter term · selective, max. five students · Fridays, 14:15–15:30"
