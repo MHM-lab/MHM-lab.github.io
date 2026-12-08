@@ -4,62 +4,49 @@
 
 - id: parsing-individual-differences
   title: "Parsing Individual Differences in Brain Disorders"
-  when: "Winter term · three weekends in November"
-  when_de: "Wintersemester · drei Wochenenden im November"
+  homepage: "https://mhm-lab.github.io/parsing-individual-differences/"
+  when: "Winter term · weekly through the semester"
+  when_de: "Wintersemester · wöchentlich über das Semester"
   teaser: >-
     This course **introduces the foundations of individual-level inference in mental health**, with a
-    focus on normative modeling, and is structured into three parts.
+    focus on normative modeling.
   teaser_de: >-
     Dieser Kurs **führt in die Grundlagen der Inferenz auf der Ebene des Individuums in der Forschung
-    zur psychischen Gesundheit ein**, mit Schwerpunkt auf normativer Modellierung, und gliedert sich in
-    drei Teile.
+    zur psychischen Gesundheit ein**, mit Schwerpunkt auf normativer Modellierung.
   details: >-
-    In **Part I**, students read *An Unquiet Mind* by Kay Redfield Jamison, a memoir by a scientist
-    living with bipolar disorder, and discuss lived experience, representation, and the diversity of how
-    mental health conditions are expressed, motivating a shift beyond average-based case-control
-    thinking. **Part II** introduces conceptual frameworks for individual differences, including HiTOP,
-    RDoC, and normative modeling. Through lectures and student-led paper discussions, students examine
-    deviation mapping, heterogeneity, and the promises and limitations of these approaches. In **Part
-    III**, students learn what biomarkers are and how they are constructed, develop Python scripts to
-    derive biomarkers from functional MRI data, and estimate normative models, gaining a practical
-    understanding of how individual-level deviation scores are computed and why they constitute a
-    central analytic currency in modern mental health research. If students wish to receive a grade for
-    this course, assessment will be based on active participation, a presentation, and a written
-    reflection on what they have learned during the course.
+    Fourteen lectures in five parts, from the clinical picture of bipolar disorder and schizophrenia and
+    a discussion of Kay Redfield Jamison's *An Unquiet Mind*, through structural and functional brain
+    biomarkers, to normative modeling and the lab's newest work. Sessions run weekly through the
+    semester and combine lectures, discussions and hands-on Python workshops. For a grade: active participation, a presentation and a
+    written reflection. Course overview, schedule and readings:
+    [course homepage](https://mhm-lab.github.io/parsing-individual-differences/).
   details_de: >-
-    In **Teil I** lesen die Studierenden *An Unquiet Mind* von Kay Redfield Jamison, die Memoiren einer
-    Wissenschaftlerin, die mit einer bipolaren Störung lebt, und diskutieren gelebte Erfahrung,
-    Repräsentation und die Vielfalt, in der sich psychische Erkrankungen äußern. Das motiviert einen
-    Schritt über das am Durchschnitt orientierte Fall-Kontroll-Denken hinaus. **Teil II** führt in
-    konzeptuelle Rahmenmodelle für individuelle Unterschiede ein, darunter HiTOP, RDoC und normative
-    Modellierung. In Vorlesungen und von Studierenden geleiteten Paperdiskussionen beschäftigen sich die
-    Studierenden mit Deviation Mapping, Heterogenität sowie den Chancen und Grenzen dieser Ansätze. In
-    **Teil III** lernen die Studierenden, was Biomarker sind und wie sie konstruiert werden, entwickeln
-    Python-Skripte, um Biomarker aus funktionellen MRT-Daten abzuleiten, und schätzen normative Modelle.
-    So gewinnen sie ein praktisches Verständnis dafür, wie individuelle Abweichungswerte berechnet
-    werden und warum sie eine zentrale analytische Währung der modernen Forschung zur psychischen
-    Gesundheit sind. Wer für den Kurs eine Note erhalten möchte, wird auf Grundlage aktiver Teilnahme,
-    eines Referats und einer schriftlichen Reflexion darüber bewertet, was sie im Kurs gelernt haben.
-  when_zh: 冬季学期 · 11月的三个周末
+    Vierzehn Vorlesungen in fünf Teilen: vom klinischen Bild der bipolaren Störung und der Schizophrenie
+    und einer Diskussion von Kay Redfield Jamisons *An Unquiet Mind* über strukturelle und funktionelle
+    Biomarker des Gehirns bis zur normativen Modellierung und den neuesten Arbeiten des Labors. Die
+    wöchentlichen Sitzungen über das Semester verbinden Vorlesungen, Diskussionen und praktische Python-Workshops. Für eine Note:
+    aktive Teilnahme, ein Referat und eine schriftliche Reflexion. Kursüberblick, Ablauf und Literatur:
+    [Kurs-Homepage](https://mhm-lab.github.io/parsing-individual-differences/).
+  when_zh: 冬季学期 · 整个学期每周上课
   teaser_zh: >-
-    本课程**介绍心理健康研究中个体层面推断的基础**，重点讲授常模建模，共分为三个部分。
+    本课程**介绍心理健康研究中个体层面推断的基础**，重点讲授常模建模。
   details_zh: >-
-    在**第一部分**，学生阅读 Kay Redfield Jamison 的 *An Unquiet Mind*，这是一位患有双相障碍的科学家写的回忆录。学生将围绕亲身经历、心理健康问题在社会中的呈现方式，以及其表现形式的多样性展开讨论，从而推动思考超越基于平均值的病例对照框架。**第二部分**介绍个体差异的概念框架，包括 HiTOP、RDoC 和常模建模。通过讲授和由学生主导的论文讨论，学生将探讨偏离图谱（deviation mapping）、异质性，以及这些方法的前景与局限。在**第三部分**，学生学习什么是生物标志物以及如何构建生物标志物，编写 Python 脚本从功能磁共振成像数据中提取生物标志物，并估计常模模型，从而切实理解个体层面的偏离分数如何计算，以及它们为何成为现代心理健康研究中的核心分析指标。如需获得本课程成绩，考核将依据课堂参与情况、一次课堂报告，以及一篇关于课程所学内容的书面反思。
-  when_hi: शीतकालीन सत्र · नवंबर में तीन सप्ताहांत
+    课程共十四讲，分为五个部分：从双相障碍与精神分裂症的临床表现，以及围绕 Kay Redfield Jamison 的 *An Unquiet Mind* 展开的讨论，到结构与功能脑生物标志物，再到常模建模和实验室的最新研究。课程在整个学期每周进行，结合讲授、讨论和 Python 实践工作坊。如需获得成绩：课堂参与、一次课堂报告和一篇书面反思。课程概览、日程与阅读材料：[课程主页](https://mhm-lab.github.io/parsing-individual-differences/)。
+  when_hi: शीतकालीन सत्र · पूरे सत्र में साप्ताहिक
   teaser_hi: >-
-    यह पाठ्यक्रम **मानसिक स्वास्थ्य में व्यक्ति-स्तरीय अनुमान (इन्फ़रेंस) की बुनियादी बातों से परिचय कराता है**, जिसमें नॉर्मेटिव मॉडलिंग पर विशेष ध्यान है, और यह तीन भागों में बँटा है।
+    यह पाठ्यक्रम **मानसिक स्वास्थ्य में व्यक्ति-स्तरीय अनुमान (इन्फ़रेंस) की बुनियादी बातों से परिचय कराता है**, जिसमें नॉर्मेटिव मॉडलिंग पर विशेष ध्यान है।
   details_hi: >-
-    **भाग I** में विद्यार्थी Kay Redfield Jamison की पुस्तक *An Unquiet Mind* पढ़ते हैं, जो बाइपोलर डिसऑर्डर के साथ जी रही एक वैज्ञानिक का संस्मरण है। वे स्वयं जिए गए अनुभव, प्रतिनिधित्व और मानसिक स्वास्थ्य संबंधी स्थितियों के प्रकट होने के विविध रूपों पर चर्चा करते हैं, जिससे औसत पर आधारित केस-कंट्रोल सोच से आगे बढ़ने की प्रेरणा मिलती है। **भाग II** व्यक्तिगत अंतरों को समझने के वैचारिक ढाँचों से परिचय कराता है, जिनमें HiTOP, RDoC और नॉर्मेटिव मॉडलिंग शामिल हैं। व्याख्यानों और विद्यार्थियों द्वारा संचालित शोध-पत्र चर्चाओं के माध्यम से विद्यार्थी डेविएशन मैपिंग, विषमता, और इन दृष्टिकोणों की संभावनाओं और सीमाओं की पड़ताल करते हैं। **भाग III** में विद्यार्थी सीखते हैं कि बायोमार्कर क्या होते हैं और कैसे बनाए जाते हैं, फ़ंक्शनल MRI डेटा से बायोमार्कर निकालने के लिए Python स्क्रिप्ट लिखते हैं, और नॉर्मेटिव मॉडल तैयार करते हैं। इससे उन्हें व्यावहारिक समझ मिलती है कि व्यक्ति-स्तर के विचलन स्कोर कैसे निकाले जाते हैं और आधुनिक मानसिक स्वास्थ्य शोध में वे विश्लेषण का एक केंद्रीय आधार क्यों हैं। यदि विद्यार्थी इस पाठ्यक्रम के लिए ग्रेड पाना चाहते हैं, तो मूल्यांकन सक्रिय भागीदारी, एक प्रस्तुति और पाठ्यक्रम के दौरान सीखी गई बातों पर एक लिखित चिंतन के आधार पर होगा।
-  when_es: Semestre de invierno · tres fines de semana en noviembre
+    पाँच भागों में चौदह व्याख्यान: बाइपोलर डिसऑर्डर और स्किज़ोफ़्रेनिया की नैदानिक तस्वीर और Kay Redfield Jamison की *An Unquiet Mind* पर चर्चा से लेकर, मस्तिष्क के संरचनात्मक और कार्यात्मक बायोमार्कर, और फिर नॉर्मेटिव मॉडलिंग तथा लैब के नवीनतम शोध तक। पूरे सत्र में चलने वाली साप्ताहिक कक्षाओं में व्याख्यान, चर्चा और Python पर व्यावहारिक वर्कशॉप शामिल हैं। ग्रेड के लिए: सक्रिय भागीदारी, एक प्रस्तुति और एक लिखित चिंतन। पाठ्यक्रम का परिचय, कार्यक्रम और पठन सामग्री: [पाठ्यक्रम होमपेज](https://mhm-lab.github.io/parsing-individual-differences/)।
+  when_es: Semestre de invierno · semanal durante todo el semestre
   teaser_es: >-
-    Este curso **presenta los fundamentos de la inferencia a nivel individual en salud mental**, con especial atención al modelado normativo, y se estructura en tres partes.
+    Este curso **presenta los fundamentos de la inferencia a nivel individual en salud mental**, con especial atención al modelado normativo.
   details_es: >-
-    En la **Parte I**, los estudiantes leen *An Unquiet Mind* (*Una mente inquieta*) de Kay Redfield Jamison, las memorias de una científica que vive con trastorno bipolar, y debaten sobre la experiencia vivida, la representación y la diversidad de formas en que se expresan los problemas de salud mental, lo que invita a ir más allá del enfoque de casos y controles basado en promedios. La **Parte II** presenta marcos conceptuales para las diferencias individuales, como HiTOP, RDoC y el modelado normativo. Mediante clases y debates de artículos dirigidos por los propios estudiantes, se examinan el mapeo de desviaciones, la heterogeneidad y las promesas y limitaciones de estos enfoques. En la **Parte III**, los estudiantes aprenden qué son los biomarcadores y cómo se construyen, desarrollan scripts de Python para obtener biomarcadores a partir de datos de resonancia magnética funcional y estiman modelos normativos. Así adquieren una comprensión práctica de cómo se calculan las puntuaciones de desviación a nivel individual y de por qué constituyen una moneda analítica central en la investigación actual en salud mental. Si se desea obtener una calificación en este curso, la evaluación se basará en la participación activa, una presentación y una reflexión escrita sobre lo aprendido durante el curso.
-  when_fr: Semestre d’hiver · trois week-ends en novembre
+    Catorce clases en cinco partes: desde el cuadro clínico del trastorno bipolar y la esquizofrenia y un debate sobre *An Unquiet Mind* (*Una mente inquieta*) de Kay Redfield Jamison, pasando por los biomarcadores cerebrales estructurales y funcionales, hasta el modelado normativo y el trabajo más reciente del laboratorio. Las sesiones semanales, a lo largo de todo el semestre, combinan clases, debates y talleres prácticos de Python. Para obtener una calificación: participación activa, una presentación y una reflexión escrita. Resumen del curso, calendario y lecturas: [página del curso](https://mhm-lab.github.io/parsing-individual-differences/).
+  when_fr: Semestre d’hiver · chaque semaine tout au long du semestre
   teaser_fr: >-
-    Ce cours **présente les fondements de l’inférence à l’échelle individuelle en santé mentale**, en mettant l’accent sur la modélisation normative. Il est organisé en trois parties.
+    Ce cours **présente les fondements de l’inférence à l’échelle individuelle en santé mentale**, en mettant l’accent sur la modélisation normative.
   details_fr: >-
-    Dans la **partie I**, les étudiants lisent *An Unquiet Mind* de Kay Redfield Jamison, les mémoires d’une scientifique vivant avec un trouble bipolaire. Ils discutent de l’expérience vécue, de la représentation et de la diversité des formes que prennent les troubles de santé mentale, ce qui invite à dépasser une approche cas-témoins fondée sur les moyennes. La **partie II** présente des cadres conceptuels pour l’étude des différences individuelles, dont HiTOP, RDoC et la modélisation normative. À travers des cours magistraux et des discussions d’articles animées par les étudiants, ceux-ci examinent la cartographie des écarts, l’hétérogénéité, ainsi que les promesses et les limites de ces approches. Dans la **partie III**, les étudiants apprennent ce que sont les biomarqueurs et comment on les construit, écrivent des scripts Python pour extraire des biomarqueurs de données d’IRM fonctionnelle et estiment des modèles normatifs. Ils comprennent ainsi concrètement comment les scores d’écart individuels sont calculés et pourquoi ils sont devenus une mesure d’analyse centrale de la recherche actuelle en santé mentale. Pour les étudiants qui souhaitent obtenir une note, l’évaluation repose sur la participation active, un exposé et une réflexion écrite sur ce qu’ils ont appris pendant le cours.
+    Quatorze cours en cinq parties : du tableau clinique du trouble bipolaire et de la schizophrénie, avec une discussion de *An Unquiet Mind* de Kay Redfield Jamison, aux biomarqueurs cérébraux structurels et fonctionnels, jusqu’à la modélisation normative et aux travaux les plus récents du laboratoire. Les séances hebdomadaires, tout au long du semestre, associent cours, discussions et ateliers pratiques en Python. Pour obtenir une note : participation active, un exposé et une réflexion écrite. Présentation du cours, programme et lectures : [page du cours](https://mhm-lab.github.io/parsing-individual-differences/).
 
 - id: fifty-ideas
   title: "Influential Ideas in Neuroscience, Psychology & Machine Learning"
