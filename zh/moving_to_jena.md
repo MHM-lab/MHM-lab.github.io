@@ -19,30 +19,22 @@ sections: collapsible
 
 ## 科研环境
 
+耶拿拥有国际公认的科研环境，优势众多。耶拿大学是**德国心理健康中心**的站点之一，我是该中心的 PI。我的教席连接耶拿大学和耶拿大学医院。耶拿还拥有两个卓越集群。
+
+多家**马克斯·普朗克研究所**、**莱布尼茨研究所**和**弗劳恩霍夫研究所**也设在耶拿。
+
+在耶拿，蔡司的身影随处可见。全球最大的[蔡司研究园区](https://www.zeiss.de/corporate/ueber-zeiss/gegenwart/daten-fakten/zeiss-standorte/jena.html)目前正在建设中。
+
 **实用链接**
 
 - [耶拿大学：科研环境](https://www.jenaversum.de/jenaversum/research/?lang=en)
 - [JenaWirtschaft：科研优势](https://www.jenawirtschaft.de/en/location/research/)
 
-**概况**
-
-耶拿拥有国际公认的科研环境，优势众多。耶拿大学是**德国心理健康中心**的站点之一，我是该中心的 PI。我的教席连接耶拿大学和耶拿大学医院。两个卓越集群进一步充实了这里的科研格局。
-
-多家**马克斯·普朗克研究所**、**莱布尼茨研究所**和**弗劳恩霍夫研究所**也设在耶拿。
-
-在耶拿，蔡司的身影随处可见。全球最大的[蔡司研究园区](https://www.zeiss.de/corporate/ueber-zeiss/gegenwart/daten-fakten/zeiss-standorte/jena.html)目前正在建设中。作为卡尔·蔡司教授（Carl Zeiss Professor），我希望与卡尔·蔡司基金会和蔡司集团（ZEISS Group）建立紧密合作，特别是在机器学习的相关课题上。
-
-## 初来乍到
+## 初来乍到与住房
 
 住房竞争可能比较激烈，但总体可以应对，托育设施也非常完善。我们的孩子很喜欢在 *Kita*（日托所）待到傍晚，这让兼顾工作与家庭变得容易得多。
 
 耶拿是一座充满活力、乐于为居民提供支持的城市。我们在**网上**办理了所有市政手续，当天就约到了办理时间，几个小时内便全部办妥，比我们预想的快得多。
-
-**实用链接**
-
-- [耶拿大学：在耶拿生活](https://www.uni-jena.de/en/1965/living-in-jena)
-- [Work in Jena：生活指南](https://www.work-in-jena.de/en/living-in-jena/)
-- [耶拿市：欢迎中心](https://neu.jena.de/en/node/51)
 
 **抵达前后的第一步**
 
@@ -51,38 +43,26 @@ sections: collapsible
 - 购买医疗保险（在德国为强制性要求）。
 - 开设德国银行账户。
 
-## 耶拿及周边的休闲活动
+**注意：** 许多私人房源以**不带家具**的形式出租，有时甚至没有厨房。请尽早申请，并充分利用大学的资源网络。
 
 **实用链接**
 
-- [Kulturarena 文化节](https://de.wikipedia.org/wiki/Kulturarena)
-- [耶拿蔡司天文馆](https://planetarium-jena.de/)
-- 如果您喜欢**山地骑行或徒步**，[Saale Horizontale](https://www.saalehorizontalehike.de) 是一条就在耶拿家门口的绝佳路线。
-- 下雪时，[图林根森林的越野滑雪区](https://www.tourenportal-thueringer-wald.de/en/cross-country-ski-trails/thuringian-forest/cross-country-ski-trails-in-the-thuringian-forest/1445333/)开车很快就能到达。
-- **捷克**比您想象的更近：[西波希米亚温泉三角区](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco/a-west-bohemian-spa-triangle)（Karlovy Vary、Mariánské Lázně、Františkovy Lázně）非常适合度过一个长周末。
-
-**亮点**
-
-- 一年一度的 **Kulturarena** 文化节，汇聚国际音乐与戏剧。
-- **蔡司天文馆**，世界上仍在运营的最古老的天文馆。
-- 萨勒河谷和图林根森林，适合徒步、骑行和各类户外活动。
-- 充满活力的学生生活，咖啡馆、俱乐部和文化场所众多。
-
-## 寻找住房
-
-**实用链接**
-
+- [耶拿大学：在耶拿生活](https://www.uni-jena.de/en/1965/living-in-jena)
+- [Work in Jena：生活指南](https://www.work-in-jena.de/en/living-in-jena/)
+- [耶拿市：欢迎中心](https://neu.jena.de/en/node/51)
 - [耶拿大学：住房信息](https://www.uni-jena.de/en/59378/finding-an-accomodation-in-jena)
 - [WG-Gesucht（合租房源）](https://www.wg-gesucht.de/en/)
 - [Studierendenwerk Thüringen：学生宿舍](https://www.stw-thueringen.de/en/housing/)
-
-**注意：** 许多私人房源以**不带家具**的形式出租，有时甚至没有厨房。请尽早申请，并充分利用大学的资源网络。
 
 ## 语言
 
 学术生活高度国际化，科研工作中普遍使用英语。在我们团队工作不要求会德语。不过，日常生活和行政事务主要使用德语。学习德语有助于融入当地和开展社交。大学的语言中心为研究人员和学生提供免费或价格实惠的课程。
 
-## 收入与生活成本
+## 生活成本与社会保障
+
+耶拿的生活成本明显低于德国大多数大城市，而工资水平相当（[可自行比较](https://livingcost.org/cost)）。可靠的托育服务、完善的社会服务和便捷的出行，使耶拿很适合年轻职场人士和家庭。这类工具中的工资数据只是粗略估计。
+
+德国提供全面的社会保障，包括医疗保险、失业保险、养老保险和公共医疗服务，均通过雇佣关系自动覆盖。大学还为国际员工和学生提供咨询、导师指导和融入支持服务。
 
 **实用链接**
 
@@ -90,13 +70,13 @@ sections: collapsible
 - [TV-L 薪资计算器](https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?id=tv-l-2025)
 - [Numbeo：生活成本](https://www.numbeo.com/cost-of-living)
 
-**耶拿的生活成本很容易在网上比较**。真正重要的是生活成本和工资中位数，这些数字反映的是大多数人的生活状况，而不只是高收入者的情况。按这一标准衡量，耶拿表现突出：生活成本明显低于德国大多数大城市（[可自行比较](https://livingcost.org/cost)），而平均工资与之相当甚至更高。再加上可靠的托育服务、完善的社会服务、医疗保健、高效的地方政府和价格亲民的公共空间，耶拿是一座各方面都很均衡的城市，对年轻职场人士和家庭尤其有吸引力。说明：该工具给出的是平均工资，仅为粗略估计，而且所依据的数据很可能存在偏差。
+## 家庭、托育与假期
 
-## 社会保障
+- 父母津贴（*Elterngeld*）：父母双方都休育儿假时，可领取最长14个月、相当于净收入65%至67%的津贴（仅一方休假时为12个月）。
+- 幼儿园与托育：费用合理，质量很高（大多带有花园，工作人员训练有素）。
+- 公立学校：免费且质量好。附近城市设有国际学校，但大多数家庭认为公立学校是不错的选择。
 
-德国提供全面的社会保障，包括医疗保险、失业保险、养老保险和公共医疗服务，均通过雇佣关系自动覆盖。大学还为国际员工和学生提供咨询、导师指导和融入支持服务。
-
-## 家庭与托育
+在德国，员工通常每年享有**25至30天带薪年假**，另加法定节假日，有充裕的时间用于旅行、休闲和陪伴家人。
 
 **实用链接**
 
@@ -104,12 +84,12 @@ sections: collapsible
 - [耶拿市：日托费用与家长缴费](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
 - [儿童津贴（Kindergeld，联邦家庭福利局）](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
 
-**概况**
+## 耶拿及周边的休闲活动
 
-- 父母津贴（*Elterngeld*）：父母双方都休育儿假时，可领取最长14个月、相当于净收入65%至67%的津贴（仅一方休假时为12个月）。
-- 幼儿园与托育：费用合理，质量很高（大多带有花园，工作人员训练有素）。
-- 公立学校：免费且质量好。附近城市设有国际学校，但大多数家庭认为公立学校是不错的选择。
-
-## 假期
-
-在德国，员工通常每年享有**25至30天带薪年假**，另加法定节假日，有充裕的时间用于旅行、休闲和陪伴家人。
+- [Kulturarena 文化节](https://de.wikipedia.org/wiki/Kulturarena)
+- [耶拿蔡司天文馆](https://planetarium-jena.de/)
+- 如果您喜欢**山地骑行或徒步**，[Saale Horizontale](https://www.saalehorizontalehike.de) 是一条就在耶拿家门口的路线。
+- 下雪时，[图林根森林的越野滑雪区](https://www.tourenportal-thueringer-wald.de/en/cross-country-ski-trails/thuringian-forest/cross-country-ski-trails-in-the-thuringian-forest/1445333/)开车很快就能到达。
+- **捷克**比您想象的更近：[西波希米亚温泉三角区](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco/a-west-bohemian-spa-triangle)（Karlovy Vary、Mariánské Lázně、Františkovy Lázně）非常适合度过一个长周末。
+- 萨勒河谷和图林根森林，适合徒步、骑行和各类户外活动。
+- 充满活力的学生生活，咖啡馆、俱乐部和文化场所众多。

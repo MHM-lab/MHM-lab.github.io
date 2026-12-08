@@ -18,30 +18,22 @@ If you would like to suggest additional information, please [get in touch](mailt
 
 ## Research environment
 
+Jena offers an internationally recognized research environment with many strengths. Friedrich Schiller University Jena is a site of the **German Center for Mental Health**, where I am a PI. My professorship bridges the university and University Hospital Jena. Jena also hosts two Clusters of Excellence.
+
+Several **Max Planck Institutes**, **Leibniz institutes**, and **Fraunhofer institutes** are also based in Jena.
+
+Carl Zeiss is everywhere in Jena. The largest [Carl Zeiss research campus worldwide](https://www.zeiss.de/corporate/ueber-zeiss/gegenwart/daten-fakten/zeiss-standorte/jena.html) is currently being built.
+
 **Useful links**
 
 - [Friedrich Schiller University Jena: Research environment](https://www.jenaversum.de/jenaversum/research/?lang=en)
 - [JenaWirtschaft: Research strengths](https://www.jenawirtschaft.de/en/location/research/)
 
-**Overview**
-
-Jena offers an internationally recognized research environment with many strengths. Friedrich Schiller University Jena is a site of the **German Center for Mental Health**, where I am a PI. My professorship bridges the university and University Hospital Jena. Two Clusters of Excellence further strengthen the research landscape.
-
-Several **Max Planck Institutes**, **Leibniz institutes**, and **Fraunhofer institutes** are also based in Jena.
-
-Carl Zeiss is everywhere in Jena. The largest [Carl Zeiss research campus worldwide](https://www.zeiss.de/corporate/ueber-zeiss/gegenwart/daten-fakten/zeiss-standorte/jena.html) is currently being built. As Carl Zeiss Professor, I aim to foster strong collaborations with the Carl Zeiss Foundation and the ZEISS Group, especially on relevant topics in machine learning.
-
-## Getting started
+## First steps and housing
 
 Housing can be competitive but manageable, and the daycare infrastructure is excellent. Our children enjoy attending *Kita* until late afternoon, which makes balancing work and family life much easier.
 
 Jena is a lively city that supports its residents. We managed all city-related paperwork **online**, received an appointment the same day, and completed everything within hours, faster than we expected.
-
-**Useful links**
-
-- [Friedrich Schiller University Jena: Living in Jena](https://www.uni-jena.de/en/1965/living-in-jena)
-- [Work in Jena: Guide](https://www.work-in-jena.de/en/living-in-jena/)
-- [City of Jena: Welcome Center](https://neu.jena.de/en/node/51)
 
 **First steps before and after arrival**
 
@@ -50,38 +42,26 @@ Jena is a lively city that supports its residents. We managed all city-related p
 - Obtain health insurance (mandatory in Germany).
 - Open a German bank account.
 
-## Things to do in and around Jena
+**Note:** Many private flats are rented **unfurnished**, sometimes without kitchens. Apply early and use university networks.
 
 **Useful links**
 
-- [Kulturarena festival](https://de.wikipedia.org/wiki/Kulturarena)
-- [Zeiss Planetarium Jena](https://planetarium-jena.de/)
-- If you enjoy **mountain biking or hiking**, the [Saale Horizontale](https://www.saalehorizontalehike.de) is a fantastic trail right on Jena's doorstep.
-- When there is snow, a [cross-country ski area in the Thuringian Forest](https://www.tourenportal-thueringer-wald.de/en/cross-country-ski-trails/thuringian-forest/cross-country-ski-trails-in-the-thuringian-forest/1445333/) is just a short drive away.
-- The **Czech Republic** is closer than you might think: the [West Bohemian Spa Triangle](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco/a-west-bohemian-spa-triangle) (Karlovy Vary, Mariánské Lázně, Františkovy Lázně) makes for a perfect extended weekend.
-
-**Highlights**
-
-- Annual **Kulturarena** with international music and theater.
-- The **Zeiss Planetarium**, the oldest in the world still in operation.
-- Saale valley and Thuringian Forest for hiking, cycling, and outdoor activities.
-- A lively student scene with cafés, clubs, and cultural venues.
-
-## Finding an apartment
-
-**Useful links**
-
+- [Friedrich Schiller University Jena: Living in Jena](https://www.uni-jena.de/en/1965/living-in-jena)
+- [Work in Jena: Guide](https://www.work-in-jena.de/en/living-in-jena/)
+- [City of Jena: Welcome Center](https://neu.jena.de/en/node/51)
 - [Friedrich Schiller University Jena: Housing information](https://www.uni-jena.de/en/59378/finding-an-accomodation-in-jena)
 - [WG-Gesucht (shared flats)](https://www.wg-gesucht.de/en/)
 - [Studierendenwerk Thüringen: Student housing](https://www.stw-thueringen.de/en/housing/)
-
-**Note:** Many private flats are rented **unfurnished**, sometimes without kitchens. Apply early and use university networks.
 
 ## Language
 
 Academic life is highly international, and English is widely spoken in research. German is not required for work in our team. However, daily life and bureaucracy are primarily in German. Learning German helps with integration and social life. The university's Language Center offers free or affordable courses for researchers and students.
 
-## Income and living costs
+## Living costs and social support
+
+Living costs in Jena are noticeably lower than in most large German cities, while salaries are comparable ([compare yourself](https://livingcost.org/cost)). Reliable daycare, good social services, and short distances make it a good place for young professionals and families. Salary figures in such tools are rough estimates.
+
+Germany provides comprehensive social protection: health insurance, unemployment insurance, pensions, and public healthcare, automatically covered through employment. The university also offers counseling, mentoring, and integration services for international staff and students.
 
 **Useful links**
 
@@ -89,13 +69,13 @@ Academic life is highly international, and English is widely spoken in research.
 - [TV-L salary calculator](https://oeffentlicher-dienst.info/c/t/rechner/tv-l/west?id=tv-l-2025)
 - [Numbeo: Cost of living](https://www.numbeo.com/cost-of-living)
 
-**Living costs in Jena are easy to compare online**. What matters are living costs and median salaries: figures that reflect conditions for most people, not just top earners. By this measure, Jena stands out: costs are noticeably lower than in most large German cities ([compare yourself](https://livingcost.org/cost)) while average salaries are comparable or higher. Add reliable daycare, strong social services, healthcare, efficient local government, and affordable public spaces, and you get a well-balanced city, especially attractive for young professionals and families. Disclaimer: the tool reports average salaries, which are only rough estimates and likely based on skewed data.
+## Family, childcare, and vacation
 
-## Social support
+- Parental allowance (*Elterngeld*): 65–67% of net income for up to 14 months when both parents take leave (12 months for one parent).
+- Kindergarten and childcare: affordable, high quality (most with gardens and well-trained staff).
+- Public schools: free and good. International schools exist in nearby cities, but most families find the public schools a good choice.
 
-Germany provides comprehensive social protection: health insurance, unemployment insurance, pensions, and public healthcare, automatically covered through employment. The university also offers counseling, mentoring, and integration services for international staff and students.
-
-## Family and childcare
+Employees in Germany typically receive **25–30 paid vacation days per year**, plus public holidays, leaving ample time for travel, leisure, and family.
 
 **Useful links**
 
@@ -103,12 +83,12 @@ Germany provides comprehensive social protection: health insurance, unemployment
 - [City of Jena: Daycare and parental fees](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
 - [Kindergeld (Federal Family Benefits Office)](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
 
-**Overview**
+## Things to do in and around Jena
 
-- Parental allowance (*Elterngeld*): 65–67% of net income for up to 14 months when both parents take leave (12 months for one parent).
-- Kindergarten and childcare: affordable, high quality (most with gardens and well-trained staff).
-- Public schools: free and good. International schools exist in nearby cities, but most families find the public schools a good choice.
-
-## Vacation
-
-Employees in Germany typically receive **25–30 paid vacation days per year**, plus public holidays, leaving ample time for travel, leisure, and family.
+- [Kulturarena festival](https://de.wikipedia.org/wiki/Kulturarena)
+- [Zeiss Planetarium Jena](https://planetarium-jena.de/)
+- If you enjoy **mountain biking or hiking**, the [Saale Horizontale](https://www.saalehorizontalehike.de) is a trail right on Jena's doorstep.
+- When there is snow, a [cross-country ski area in the Thuringian Forest](https://www.tourenportal-thueringer-wald.de/en/cross-country-ski-trails/thuringian-forest/cross-country-ski-trails-in-the-thuringian-forest/1445333/) is just a short drive away.
+- The **Czech Republic** is closer than you might think: the [West Bohemian Spa Triangle](https://www.visitczechia.com/en-us/things-to-do/places/landmarks/unesco/a-west-bohemian-spa-triangle) (Karlovy Vary, Mariánské Lázně, Františkovy Lázně) makes for a good extended weekend.
+- Saale valley and Thuringian Forest for hiking, cycling, and outdoor activities.
+- A lively student scene with cafés, clubs, and cultural venues.
