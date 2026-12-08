@@ -11,7 +11,7 @@ Nous sommes tous différents et imparfaits : nous échouons, nous nous méprenon
 
 ## Une communication attentive, bienveillante et honnête
 
-La communication est l’une des compétences relationnelles les plus difficiles, mais aussi l’une des plus importantes. Bien communiquer, cela s’apprend. Nous cherchons à construire un laboratoire fondé sur une communication attentive, bienveillante et honnête. Nous prenons le temps de réfléchir à ce que cela signifie pour chacun de nous et pour le groupe, et nous nous aidons mutuellement à mieux communiquer, avec nous-mêmes comme avec les autres.
+La communication est l’une des compétences les plus difficiles et les plus importantes, et elle s’apprend. Nous visons une communication attentive, bienveillante et honnête, et nous nous aidons à progresser.
 
 ## Se réjouir ensemble et se soutenir
 La science récompense souvent davantage les individus que les groupes. Nous nous réjouissons pourtant des réussites des autres, car aucun de nos travaux ne serait possible sans les personnes qui nous entourent.

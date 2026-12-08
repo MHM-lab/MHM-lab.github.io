@@ -11,7 +11,7 @@ Wir sind alle verschieden und unvollkommen: Wir scheitern, schätzen Situationen
 
 ## Aufmerksam, freundlich und ehrlich kommunizieren
 
-Kommunikation ist eine der schwierigsten und zugleich wichtigsten zwischenmenschlichen Fähigkeiten. Gute Kommunikation lässt sich üben. Wir möchten ein Labor gestalten, das auf aufmerksamer, freundlicher und ehrlicher Kommunikation beruht. Wir nehmen uns Zeit, darüber nachzudenken, was das für jede und jeden Einzelnen und für uns als Gruppe bedeutet, und unterstützen einander dabei, besser mit uns selbst und miteinander zu kommunizieren.
+Kommunikation ist eine der schwierigsten und wichtigsten Fähigkeiten, und sie lässt sich lernen. Wir wollen aufmerksam, freundlich und ehrlich miteinander kommunizieren und helfen einander, darin besser zu werden.
 
 ## Einander feiern und unterstützen
 Die Wissenschaft belohnt oft eher Einzelne als Gruppen. Wir freuen uns trotzdem über die Erfolge der anderen, denn nichts von unserer Arbeit wäre ohne die Menschen um uns herum möglich.

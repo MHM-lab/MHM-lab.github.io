@@ -11,14 +11,14 @@ Todos somos distintos e imperfectos: fallamos, juzgamos mal el contexto y, a vec
 
 ## Comunicación atenta, amable y honesta
 
-La comunicación es una de las habilidades interpersonales más difíciles y, a la vez, una de las más importantes. Una buena comunicación se puede cultivar. Intentamos construir un laboratorio basado en una comunicación atenta, amable y honesta. Nos tomamos tiempo para pensar qué significa esto para cada uno de nosotros y para el grupo, y nos apoyamos mutuamente para comunicarnos mejor con nosotros mismos y con los demás.
+La comunicación es una de las habilidades más difíciles e importantes, y se puede aprender. Buscamos una comunicación atenta, amable y honesta, y nos ayudamos a mejorar en ella.
 
 ## Celebrarnos y apoyarnos mutuamente
 La ciencia suele recompensar más a las personas individuales que a los grupos. Aun así, celebramos los éxitos de los demás, porque nada de nuestro trabajo sería posible sin las personas que nos rodean.
 
 ## Valorar la diversidad
 
-Valoramos la diversidad e intentamos reducir al mínimo los sesgos. No siempre es fácil, así que nos ayudamos a estar atentos cuando puedan intervenir sesgos inconscientes, creencias erróneas u otros puntos ciegos. Nuestro objetivo es lograr la igualdad de oportunidades.
+Valoramos la diversidad e intentamos reducir al mínimo los sesgos. No siempre es fácil, así que nos ayudamos a estar atentos cuando puedan intervenir sesgos inconscientes, creencias erróneas u otros puntos ciegos. Nuestro objetivo es la igualdad de oportunidades.
 
 ## Aprender del fracaso
 

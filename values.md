@@ -10,14 +10,14 @@ We are all different and imperfect: we fail, misjudge context, and occasionally 
 
 ## Attentive, kind, and honest communication
 
-Communication is one of the most difficult, yet one of the most important interpersonal skills. Skillful communication can be cultivated. We try to build a lab based on attentive, kind, and honest communication. We take time to think about what it means for us individually and as a group and support each other in becoming better communicators with ourselves and each other.
+Communication is one of the hardest and most important skills, and it can be learned. We aim for attentive, kind, and honest communication and help each other get better at it.
 
 ## Celebrate and support each other
 Science often rewards individuals more than groups. We celebrate each other's successes anyway, because none of our work would be possible without the people around us.
 
 ## Embrace diversity
 
-We value diversity and try to minimize biases. This is not always easy, so we point out to each other, kindly, when unconscious biases, false beliefs, or other blind spots may be at play. Our goal is to achieve equality of opportunity.
+We value diversity and try to minimize biases. This is not always easy, so we point out to each other, kindly, when unconscious biases, false beliefs, or other blind spots may be at play. Our goal is equal opportunity.
 
 ## Learn from failure
 
