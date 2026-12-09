@@ -26,12 +26,12 @@ Envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Trabajar con nosotros</h2>
 <div class="buttons compact toggles">
-<a class="button secondary toggle" href="#learn">Cómo aprendemos</a>
+<a class="button secondary toggle" href="#learn">Cómo aprendemos y trabajamos</a>
 <a class="button secondary toggle" href="#mentorship">Mentoría</a>
 <a class="button secondary page-link" href="/es/values/">Nuestros valores</a>
 </div>
 <section class="toggle-panel" id="learn">
-<h3>Cómo aprendemos</h3>
+<h3>Cómo aprendemos y trabajamos</h3>
 <p>Nuestro laboratorio quiere ofrecer un entorno en el que aprender sea una alegría, sin dejar de reconocer que los retos importantes traen consigo, inevitablemente, resistencias internas (p. ej., procrastinación, inseguridad, miedo al fracaso) y externas (p. ej., revisiones críticas, rechazos o comentarios decepcionantes). Consideramos estas experiencias parte del crecimiento de cada persona en la ciencia.</p>
 <p>Aunque la ciencia exige a menudo periodos de trabajo concentrado y en solitario, siempre que es posible creamos oportunidades para aprender en colaboración y reflexionar en común. Queremos ayudar a las personas a convertirse en investigadores competentes y con confianza en sí mismos, capaces de abordar problemas difíciles y de contribuir de forma responsable a la sociedad. En nuestro laboratorio le animamos a desarrollar tanto las habilidades técnicas como las cualidades personales necesarias para perseguir objetivos ambiciosos, dentro o fuera del ámbito académico.</p>
 <p>Damos la bienvenida a personas de todos los orígenes y valoramos la diversidad de perspectivas, experiencias y trayectorias. A todo el mundo le pedimos curiosidad y disposición para trabajar duro. A cambio, apoyamos a cada persona para que crezca a su propio ritmo y en su propia dirección.</p>

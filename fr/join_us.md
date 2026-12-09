@@ -26,12 +26,12 @@ Envoyez par e-mail à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Travailler avec nous</h2>
 <div class="buttons compact toggles">
-<a class="button secondary toggle" href="#learn">Comment nous apprenons</a>
+<a class="button secondary toggle" href="#learn">Comment nous apprenons et travaillons</a>
 <a class="button secondary toggle" href="#mentorship">Encadrement</a>
 <a class="button secondary page-link" href="/fr/values/">Nos valeurs</a>
 </div>
 <section class="toggle-panel" id="learn">
-<h3>Comment nous apprenons</h3>
+<h3>Comment nous apprenons et travaillons</h3>
 <p>Notre laboratoire veut offrir un cadre où l’on apprend avec plaisir, tout en sachant que les défis qui comptent s’accompagnent inévitablement de résistances internes (par exemple la procrastination, le doute de soi, la peur de l’échec) et externes (par exemple des évaluations critiques, des refus ou des retours décevants). Nous considérons ces expériences comme une part du chemin pour grandir en tant que scientifique.</p>
 <p>La science demande souvent des périodes de travail concentré et solitaire, mais nous créons dès que possible des occasions d’apprendre ensemble et de réfléchir en commun. Nous voulons aider chacun à devenir une chercheuse ou un chercheur compétent et sûr de soi, capable de s’attaquer à des problèmes difficiles et de contribuer de manière responsable à la société. Dans notre laboratoire, nous vous encourageons à développer à la fois les compétences techniques et les qualités personnelles nécessaires pour poursuivre des objectifs ambitieux, dans le monde académique ou ailleurs.</p>
 <p>Nous accueillons des personnes de tous horizons et nous apprécions la diversité des points de vue, des expériences et des parcours. Nous demandons à chacun de la curiosité et la volonté de travailler dur. En retour, nous aidons chaque personne à progresser à son propre rythme et dans sa propre direction.</p>
