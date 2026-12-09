@@ -323,3 +323,10 @@ details.section-card { padding-bottom: 1.1rem; }
 
 /* Teaching page: who teaches the course, right under the term line */
 p.who { margin: -0.2rem 0 0.6rem; color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+
+/* Hidden list that opens on click (e.g. fellowship programmes on Join Us) */
+details.fold { margin: 0.4rem 0 1rem; }
+details.fold summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details.fold h4 { margin: 0.8rem 0 0.2rem; font-size: 0.9rem; color: var(--green); }
+details.fold ul { margin: 0.2rem 0; padding-left: 1.2rem; }
+details.fold .small { color: var(--muted); font-size: 0.85rem; }
