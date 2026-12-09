@@ -10,6 +10,8 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 
 *Open calls* for postdoc, PhD, data scientist, and HiWi positions appear here.
 
+*Theses and internships:* students interested in a bachelor's or master's thesis or an internship are welcome to apply directly, or to first join our [selective seminar](/teaching/#seminar) to get to know the lab.
+
 *To apply*, send [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and your references' official university or company email addresses and phone numbers.
 
 *Fellowships and questions:* please also get in touch if you would like to apply for your own funding with us, such as a Marie Curie fellowship, or if you have questions.
@@ -17,15 +19,10 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Working with us</h2>
 <div class="buttons compact toggles">
-<a class="button secondary toggle" href="#students">Theses &amp; internships</a>
 <a class="button secondary toggle" href="#learn">How we learn</a>
 <a class="button secondary toggle" href="#mentorship">Mentorship</a>
 <a class="button secondary page-link" href="/values/">Our values</a>
 </div>
-<section class="toggle-panel" id="students">
-<h3>Master's and bachelor's students</h3>
-<p>Students interested in a bachelor's or master's thesis or an internship are welcome to apply directly, or to first join our <a href="/teaching/#seminar">selective seminar</a> to get to know the lab.</p>
-</section>
 <section class="toggle-panel" id="learn">
 <h3>How we learn</h3>
 <p>Our lab aims to provide an environment in which learning is joyful, while recognizing that meaningful challenges inevitably come with both internal resistance (e.g., procrastination, self-doubt, fear of failure) and external resistance (e.g., critical reviews, rejection, or disappointing feedback). We see these experiences as part of growing as a scientist.</p>

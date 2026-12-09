@@ -11,6 +11,8 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 
 *招聘信息*：博士后、博士研究生、数据科学家和学生助研（HiWi）职位的招聘信息将在此发布。
 
+*毕业论文与实习*：有意在我们这里完成本科或硕士毕业论文、或进行实习的学生，可以直接申请，也可以先参加我们的[择优录取研讨课](/zh/teaching/#seminar)，借此了解实验室。
+
 *申请方式*：请向 [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) 发送您的简历、简短的研究兴趣陈述，以及推荐人的大学或公司官方电子邮箱和电话号码。
 
 *奖学金与问题*：如果您希望与我们一起申请个人资助（例如玛丽·居里学者项目），或有任何问题，也欢迎与我们联系。
@@ -18,15 +20,10 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 <!-- 带有 "toggle" 类的按钮会就地展开 id 相同的 <section class="toggle-panel">。 -->
 <h2>与我们共事</h2>
 <div class="buttons compact toggles">
-<a class="button secondary toggle" href="#students">毕业论文与实习</a>
 <a class="button secondary toggle" href="#learn">我们如何学习</a>
 <a class="button secondary toggle" href="#mentorship">指导关系</a>
 <a class="button secondary page-link" href="/zh/values/">我们的价值观</a>
 </div>
-<section class="toggle-panel" id="students">
-<h3>硕士生与本科生</h3>
-<p>有意在我们这里完成本科或硕士毕业论文、或进行实习的学生，可以直接申请，也可以先参加我们的<a href="/zh/teaching/#seminar">择优录取研讨课</a>，借此了解实验室。</p>
-</section>
 <section class="toggle-panel" id="learn">
 <h3>我们如何学习</h3>
 <p>我们希望实验室成为一个让学习充满乐趣的地方，同时也清楚，有意义的挑战必然伴随着内在阻力（例如拖延、自我怀疑、害怕失败）和外在阻力（例如严厉的审稿意见、被拒稿或不尽如人意的反馈）。我们把这些经历看作科研成长的一部分。</p>

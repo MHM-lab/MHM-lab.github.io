@@ -11,6 +11,8 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 
 *Convocatorias:* aquí publicamos los puestos de posdoc, doctorado, ciencia de datos y asistente estudiantil (HiWi).
 
+*Tesis y prácticas:* si le interesa realizar con nosotros una tesis de grado o de máster, o unas prácticas, puede presentar su candidatura directamente o participar primero en nuestro [seminario con selección previa](/es/teaching/#seminar) para conocer el laboratorio.
+
 *Candidaturas:* envíe a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los correos oficiales de universidad o empresa y teléfonos de sus referencias.
 
 *Becas y preguntas:* escríbanos también si desea solicitar con nosotros financiación propia, como una beca Marie Curie, o si tiene preguntas.
@@ -18,15 +20,10 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Trabajar con nosotros</h2>
 <div class="buttons compact toggles">
-<a class="button secondary toggle" href="#students">Tesis y prácticas</a>
 <a class="button secondary toggle" href="#learn">Cómo aprendemos</a>
 <a class="button secondary toggle" href="#mentorship">Mentoría</a>
 <a class="button secondary page-link" href="/es/values/">Nuestros valores</a>
 </div>
-<section class="toggle-panel" id="students">
-<h3>Estudiantes de máster y de grado</h3>
-<p>Si le interesa realizar con nosotros una tesis de grado o de máster, o unas prácticas, puede presentar su candidatura directamente o participar primero en nuestro <a href="/es/teaching/#seminar">seminario con selección previa</a> para conocer el laboratorio.</p>
-</section>
 <section class="toggle-panel" id="learn">
 <h3>Cómo aprendemos</h3>
 <p>Nuestro laboratorio quiere ofrecer un entorno en el que aprender sea una alegría, sin dejar de reconocer que los retos importantes traen consigo, inevitablemente, resistencias internas (p. ej., procrastinación, inseguridad, miedo al fracaso) y externas (p. ej., revisiones críticas, rechazos o comentarios decepcionantes). Consideramos estas experiencias parte del crecimiento de cada persona en la ciencia.</p>

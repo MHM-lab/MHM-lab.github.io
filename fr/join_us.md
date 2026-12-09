@@ -11,6 +11,8 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 
 *Offres de postes :* nous publions ici les postes de postdoc, de doctorat, de data scientist et d’assistant de recherche (HiWi).
 
+*Mémoires et stages :* les étudiants intéressés par un mémoire de licence ou de master, ou par un stage, peuvent postuler directement ou commencer par suivre notre [séminaire sur sélection](/fr/teaching/#seminar) pour faire connaissance avec le laboratoire.
+
 *Candidatures :* envoyez à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV, une courte présentation de vos centres d’intérêt et l’adresse e-mail officielle d’université ou d’entreprise et le numéro de téléphone de vos référents.
 
 *Bourses et questions :* n’hésitez pas non plus à nous écrire si vous souhaitez solliciter avec nous votre propre financement, par exemple une bourse Marie Curie, ou si vous avez des questions.
@@ -18,15 +20,10 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Travailler avec nous</h2>
 <div class="buttons compact toggles">
-<a class="button secondary toggle" href="#students">Mémoires &amp; stages</a>
 <a class="button secondary toggle" href="#learn">Comment nous apprenons</a>
 <a class="button secondary toggle" href="#mentorship">Encadrement</a>
 <a class="button secondary page-link" href="/fr/values/">Nos valeurs</a>
 </div>
-<section class="toggle-panel" id="students">
-<h3>Étudiants en master et en licence</h3>
-<p>Les étudiants intéressés par un mémoire de licence ou de master, ou par un stage, peuvent postuler directement ou commencer par suivre notre <a href="/fr/teaching/#seminar">séminaire sur sélection</a> pour faire connaissance avec le laboratoire.</p>
-</section>
 <section class="toggle-panel" id="learn">
 <h3>Comment nous apprenons</h3>
 <p>Notre laboratoire veut offrir un cadre où l’on apprend avec plaisir, tout en sachant que les défis qui comptent s’accompagnent inévitablement de résistances internes (par exemple la procrastination, le doute de soi, la peur de l’échec) et externes (par exemple des évaluations critiques, des refus ou des retours décevants). Nous considérons ces expériences comme une part du chemin pour grandir en tant que scientifique.</p>
