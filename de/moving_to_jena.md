@@ -31,7 +31,7 @@ Carl Zeiss ist in Jena überall präsent. Derzeit entsteht der weltweit größte
 **Nützliche Links**
 
 - [Friedrich-Schiller-Universität Jena: Forschungsumfeld](https://www.jenaversum.de/jenaversum/research/?lang=en)
-- [JenaWirtschaft: Forschungsstärken](https://www.jenawirtschaft.de/en/location/research/)
+- [JenaWirtschaft: Forschungsstärken](https://www.jenawirtschaft.de/en/location/research-science/)
 
 ## Ankommen und Wohnen
 
@@ -85,7 +85,7 @@ Beschäftigte in Deutschland erhalten in der Regel **25–30 bezahlte Urlaubstag
 
 - [Work in Jena: Unterstützung für Familien](https://www.work-in-jena.de/en/living-in-jena/family/)
 - [Stadt Jena: Kita-Gebühren und Elternbeitragsrechner](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
-- [Kindergeld (Familienkasse)](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
+- [Kindergeld (Familienkasse)](https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld)
 
 ## Freizeit in und um Jena
 

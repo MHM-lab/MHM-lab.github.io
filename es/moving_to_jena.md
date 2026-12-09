@@ -31,7 +31,7 @@ Carl Zeiss está presente en toda Jena. Actualmente se está construyendo el [ma
 **Enlaces útiles**
 
 - [Universidad Friedrich Schiller de Jena: entorno de investigación](https://www.jenaversum.de/jenaversum/research/?lang=en)
-- [JenaWirtschaft: puntos fuertes en investigación](https://www.jenawirtschaft.de/en/location/research/)
+- [JenaWirtschaft: puntos fuertes en investigación](https://www.jenawirtschaft.de/en/location/research-science/)
 
 ## Primeros pasos y vivienda
 
@@ -85,7 +85,7 @@ En Alemania, las personas empleadas suelen disponer de **entre 25 y 30 días de 
 
 - [Work in Jena: apoyo a las familias](https://www.work-in-jena.de/en/living-in-jena/family/)
 - [Ciudad de Jena: tarifas de guardería y cuotas para las familias](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
-- [Kindergeld, prestación por hijos (Familienkasse)](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
+- [Kindergeld, prestación por hijos (Familienkasse)](https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld)
 
 ## Qué hacer en Jena y sus alrededores
 

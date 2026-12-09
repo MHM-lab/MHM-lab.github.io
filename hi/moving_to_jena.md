@@ -31,7 +31,7 @@ back_title: Join Us
 **उपयोगी लिंक**
 
 - [फ्रेडरिक शिलर विश्वविद्यालय, येना: शोध का वातावरण](https://www.jenaversum.de/jenaversum/research/?lang=en)
-- [JenaWirtschaft: शोध के प्रमुख क्षेत्र](https://www.jenawirtschaft.de/en/location/research/)
+- [JenaWirtschaft: शोध के प्रमुख क्षेत्र](https://www.jenawirtschaft.de/en/location/research-science/)
 
 ## शुरुआत और घर
 
@@ -85,7 +85,7 @@ back_title: Join Us
 
 - [Work in Jena: परिवारों के लिए सहायता](https://www.work-in-jena.de/en/living-in-jena/family/)
 - [येना शहर: डेकेयर और अभिभावक शुल्क](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
-- [Kindergeld (संघीय पारिवारिक लाभ कार्यालय)](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
+- [Kindergeld (संघीय पारिवारिक लाभ कार्यालय)](https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld)
 
 ## येना और आसपास क्या करें
 

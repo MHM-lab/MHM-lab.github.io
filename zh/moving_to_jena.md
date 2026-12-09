@@ -31,7 +31,7 @@ back_title: Join Us
 **实用链接**
 
 - [耶拿大学：科研环境](https://www.jenaversum.de/jenaversum/research/?lang=en)
-- [JenaWirtschaft：科研优势](https://www.jenawirtschaft.de/en/location/research/)
+- [JenaWirtschaft：科研优势](https://www.jenawirtschaft.de/en/location/research-science/)
 
 ## 初来乍到与住房
 
@@ -85,7 +85,7 @@ back_title: Join Us
 
 - [Work in Jena：家庭支持](https://www.work-in-jena.de/en/living-in-jena/family/)
 - [耶拿市：日托费用与家长缴费](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
-- [儿童津贴（Kindergeld，联邦家庭福利局）](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
+- [儿童津贴（Kindergeld，联邦家庭福利局）](https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld)
 
 ## 耶拿及周边的休闲活动
 

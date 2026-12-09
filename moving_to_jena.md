@@ -30,7 +30,7 @@ Carl Zeiss is everywhere in Jena. The largest [Carl Zeiss research campus worldw
 **Useful links**
 
 - [Friedrich Schiller University Jena: Research environment](https://www.jenaversum.de/jenaversum/research/?lang=en)
-- [JenaWirtschaft: Research strengths](https://www.jenawirtschaft.de/en/location/research/)
+- [JenaWirtschaft: Research strengths](https://www.jenawirtschaft.de/en/location/research-science/)
 
 ## First steps and housing
 
@@ -84,7 +84,7 @@ Employees in Germany typically receive **25–30 paid vacation days per year**, 
 
 - [Work in Jena: Family support](https://www.work-in-jena.de/en/living-in-jena/family/)
 - [City of Jena: Daycare and parental fees](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
-- [Kindergeld (Federal Family Benefits Office)](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
+- [Kindergeld (Federal Family Benefits Office)](https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld)
 
 ## Things to do in and around Jena
 

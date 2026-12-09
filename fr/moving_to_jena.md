@@ -31,7 +31,7 @@ Carl Zeiss est présent partout à Iéna. Le plus grand [campus de recherche Car
 **Liens utiles**
 
 - [Université Friedrich-Schiller d’Iéna : environnement de recherche](https://www.jenaversum.de/jenaversum/research/?lang=en)
-- [JenaWirtschaft : points forts de la recherche](https://www.jenawirtschaft.de/en/location/research/)
+- [JenaWirtschaft : points forts de la recherche](https://www.jenawirtschaft.de/en/location/research-science/)
 
 ## Premiers pas et logement
 
@@ -85,7 +85,7 @@ En Allemagne, les salariés bénéficient généralement de **25 à 30 jours de 
 
 - [Work in Jena : soutien aux familles](https://www.work-in-jena.de/en/living-in-jena/family/)
 - [Ville d’Iéna : crèches et participation des parents](https://service.jena.de/en/day-care-fees-and-parental-fee-calculation)
-- [Kindergeld, allocations familiales (Familienkasse)](https://www.arbeitsagentur.de/familie-und-kinder/kindergeld)
+- [Kindergeld, allocations familiales (Familienkasse)](https://www.arbeitsagentur.de/familie-und-kinder/infos-rund-um-kindergeld)
 
 ## Loisirs à Iéna et dans les environs
 
