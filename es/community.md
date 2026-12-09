@@ -13,10 +13,10 @@ Nuestra sede institucional y nuestras contribuciones a la comunidad científica 
 
 ## Nuestras contribuciones
 
-- **Workshop on Machine Learning in Clinical Neuroimaging** ([MLCN](https://mlcnworkshop.github.io)) en MICCAI: coorganizado ocho veces desde 2018.
-- **[ECNP](https://www.ecnp.eu):** Scientific Program Committee (2026), Abstract and Poster Committee (2026–2029) y ECNP Network on AI in Mental Health.
-- **[ELLIS Unit Jena](https://www.ellis-jena.ai/thomas-wolfers/):** miembro de la red European Laboratory for Learning and Intelligent Systems.
-- **[Digital Academy](https://www.uni-jena.de/388487/digital-academy)** de la Universidad Friedrich Schiller de Jena.
+- **[Workshop on Machine Learning in Clinical Neuroimaging (MLCN)](https://mlcnworkshop.github.io)** en MICCAI: coorganizado ocho veces desde 2018.
+- **[European College of Neuropsychopharmacology (ECNP)](https://www.ecnp.eu):** Scientific Program Committee (2026), Abstract and Poster Committee (2026–2029) y ECNP Network on AI in Mental Health.
+- **[European Laboratory for Learning and Intelligent Systems (ELLIS), Unit Jena](https://www.ellis-jena.ai/thomas-wolfers/):** miembro.
+- **[Digital Academy de la Universidad Friedrich Schiller de Jena](https://www.uni-jena.de/388487/digital-academy)**.
 - **[Centro Alemán de Salud Mental (DZPG)](https://www.dzpg.org):** investigador principal en la sede de Jena.
 
 ## En Jena (Alemania)

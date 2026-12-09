@@ -13,10 +13,10 @@ Notre ancrage institutionnel et nos contributions à la communauté scientifique
 
 ## Nos contributions
 
-- **Workshop on Machine Learning in Clinical Neuroimaging** ([MLCN](https://mlcnworkshop.github.io)) à MICCAI : coorganisé à huit reprises depuis 2018.
-- **[ECNP](https://www.ecnp.eu) :** Scientific Program Committee (2026), Abstract and Poster Committee (2026–2029) et ECNP Network on AI in Mental Health.
-- **[ELLIS Unit Jena](https://www.ellis-jena.ai/thomas-wolfers/) :** membre du réseau European Laboratory for Learning and Intelligent Systems.
-- **[Digital Academy](https://www.uni-jena.de/388487/digital-academy)** de l’Université Friedrich-Schiller d’Iéna.
+- **[Workshop on Machine Learning in Clinical Neuroimaging (MLCN)](https://mlcnworkshop.github.io)** à MICCAI : coorganisé à huit reprises depuis 2018.
+- **[European College of Neuropsychopharmacology (ECNP)](https://www.ecnp.eu) :** Scientific Program Committee (2026), Abstract and Poster Committee (2026–2029) et ECNP Network on AI in Mental Health.
+- **[European Laboratory for Learning and Intelligent Systems (ELLIS), Unit Jena](https://www.ellis-jena.ai/thomas-wolfers/) :** membre.
+- **[Digital Academy de l’Université Friedrich-Schiller d’Iéna](https://www.uni-jena.de/388487/digital-academy)**.
 - **[Centre allemand pour la santé mentale (DZPG)](https://www.dzpg.org) :** PI sur le site d’Iéna.
 
 ## À Iéna, en Allemagne

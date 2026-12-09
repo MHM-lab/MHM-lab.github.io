@@ -13,10 +13,10 @@ back_title: Join Us
 
 ## हमारे योगदान
 
-- MICCAI में **Workshop on Machine Learning in Clinical Neuroimaging** ([MLCN](https://mlcnworkshop.github.io)): 2018 से अब तक आठ बार सह-आयोजन।
-- **[ECNP](https://www.ecnp.eu):** Scientific Program Committee (2026), Abstract and Poster Committee (2026–2029) और ECNP Network on AI in Mental Health।
-- **[ELLIS Unit Jena](https://www.ellis-jena.ai/thomas-wolfers/):** European Laboratory for Learning and Intelligent Systems नेटवर्क की सदस्यता।
-- फ्रेडरिक शिलर विश्वविद्यालय, येना की **[Digital Academy](https://www.uni-jena.de/388487/digital-academy)**।
+- MICCAI में **[Workshop on Machine Learning in Clinical Neuroimaging (MLCN)](https://mlcnworkshop.github.io)**: 2018 से अब तक आठ बार सह-आयोजन।
+- **[European College of Neuropsychopharmacology (ECNP)](https://www.ecnp.eu):** Scientific Program Committee (2026), Abstract and Poster Committee (2026–2029) और ECNP Network on AI in Mental Health।
+- **[European Laboratory for Learning and Intelligent Systems (ELLIS), Unit Jena](https://www.ellis-jena.ai/thomas-wolfers/):** सदस्यता।
+- **[फ्रेडरिक शिलर विश्वविद्यालय, येना की Digital Academy](https://www.uni-jena.de/388487/digital-academy)**।
 - **[जर्मन मानसिक स्वास्थ्य केंद्र (DZPG)](https://www.dzpg.org):** येना स्थल पर प्रधान अन्वेषक (PI)।
 
 ## येना, जर्मनी में
