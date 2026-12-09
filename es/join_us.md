@@ -11,11 +11,13 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 
 *Convocatorias:* aquí publicamos los puestos de posdoc, doctorado, ciencia de datos y asistente estudiantil (HiWi).
 
-*Tesis y prácticas:* si le interesa realizar con nosotros una tesis de grado o de máster, o unas prácticas, puede presentar su candidatura directamente o participar primero en nuestro [seminario con selección previa](/es/teaching/#seminar) para conocer el laboratorio.
+*Becas y preguntas:* con gusto apoyamos las solicitudes de financiación propia con nosotros, como una beca Marie Curie. También son bienvenidas preguntas de cualquier tipo.
 
-*Candidaturas:* envíe a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los correos oficiales de universidad o empresa y teléfonos de sus referencias.
+*Candidaturas:* envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los datos de contacto de sus referencias: su correo oficial de universidad o empresa y su teléfono.
 
-*Becas y preguntas:* escríbanos también si desea solicitar con nosotros financiación propia, como una beca Marie Curie, o si tiene preguntas.
+## Tesis y prácticas
+
+Si le interesa realizar con nosotros una tesis de grado o de máster, o unas prácticas, puede presentar su candidatura directamente o participar primero en nuestro [seminario con selección previa](/es/teaching/#seminar) para conocer el laboratorio.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Trabajar con nosotros</h2>

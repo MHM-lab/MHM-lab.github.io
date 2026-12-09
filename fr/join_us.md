@@ -11,11 +11,13 @@ description: "Postes ouverts, mémoires et stages au laboratoire Mental Health M
 
 *Offres de postes :* nous publions ici les postes de postdoc, de doctorat, de data scientist et d’assistant de recherche (HiWi).
 
-*Mémoires et stages :* les étudiants intéressés par un mémoire de licence ou de master, ou par un stage, peuvent postuler directement ou commencer par suivre notre [séminaire sur sélection](/fr/teaching/#seminar) pour faire connaissance avec le laboratoire.
+*Bourses et questions :* nous soutenons volontiers les demandes de financement propre chez nous, par exemple une bourse Marie Curie. Les questions de tout ordre sont aussi les bienvenues.
 
-*Candidatures :* envoyez à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV, une courte présentation de vos centres d’intérêt et l’adresse e-mail officielle d’université ou d’entreprise et le numéro de téléphone de vos référents.
+*Candidatures :* envoyez par e-mail à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV, une courte présentation de vos centres d’intérêt et les coordonnées de vos référents : leur adresse e-mail officielle d’université ou d’entreprise et leur numéro de téléphone.
 
-*Bourses et questions :* n’hésitez pas non plus à nous écrire si vous souhaitez solliciter avec nous votre propre financement, par exemple une bourse Marie Curie, ou si vous avez des questions.
+## Mémoires et stages
+
+Les étudiants intéressés par un mémoire de licence ou de master, ou par un stage, peuvent postuler directement ou commencer par suivre notre [séminaire sur sélection](/fr/teaching/#seminar) pour faire connaissance avec le laboratoire.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Travailler avec nous</h2>
