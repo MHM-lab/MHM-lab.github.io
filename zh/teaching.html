@@ -12,6 +12,7 @@ description: "耶拿大学（弗里德里希·席勒大学）开设的神经科�
 <section class="course" id="{{ course.id }}">
 <h2>{{ course.title }}</h2>
 <p class="meta">{{ course.when_zh | default: course.when }}</p>
+{% if course.who %}<p class="who">授课：{{ course.who }}</p>{% endif %}
 {{ course.teaser_zh | default: course.teaser | markdownify }}
 {% if course.homepage %}<p class="buttons compact"><a class="button" href="{{ course.homepage }}">课程主页 →</a></p>{% endif %}
 <details class="course-details">

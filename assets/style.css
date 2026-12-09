@@ -320,3 +320,6 @@ details.section-card { padding-bottom: 1.1rem; }
 
 /* Buttons on Join Us that open another page (not a panel) get an arrow */
 .page-link::after { content: " →"; }
+
+/* Teaching page: who teaches the course, right under the term line */
+p.who { margin: -0.2rem 0 0.6rem; color: var(--muted); font-size: 0.9rem; font-weight: 600; }

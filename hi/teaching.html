@@ -12,6 +12,7 @@ description: "फ्रेडरिक शिलर विश्वविद्�
 <section class="course" id="{{ course.id }}">
 <h2>{{ course.title }}</h2>
 <p class="meta">{{ course.when_hi | default: course.when }}</p>
+{% if course.who %}<p class="who">शिक्षक: {{ course.who }}</p>{% endif %}
 {{ course.teaser_hi | default: course.teaser | markdownify }}
 {% if course.homepage %}<p class="buttons compact"><a class="button" href="{{ course.homepage }}">पाठ्यक्रम होमपेज →</a></p>{% endif %}
 <details class="course-details">

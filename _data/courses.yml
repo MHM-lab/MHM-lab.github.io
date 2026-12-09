@@ -1,8 +1,9 @@
-# COURSES (Teaching page). Each course shows title, when, and a one-sentence teaser;
+# COURSES (Teaching page). who: the people who teach the course (names, same in every language). Each course shows title, when, and a one-sentence teaser;
 # the full description opens with "Course details". Markdown (**bold**, *italic*, [links](...)) works.
 # *_de: the same in German (course titles stay in English).
 
 - id: parsing-individual-differences
+  who: Thomas Wolfers, Mebin Muhammed Hamzakoya Sulaikha, Atharva Kand, Nitin Sharma
   title: "Parsing Individual Differences in Brain Disorders"
   homepage: "https://mhm-lab.github.io/parsing-individual-differences/"
   when: "Winter term · weekly through the semester"
@@ -49,6 +50,7 @@
     Quatorze séances en cinq parties : du tableau clinique du trouble bipolaire et de la schizophrénie, avec une discussion de *An Unquiet Mind* de Kay Redfield Jamison, aux biomarqueurs cérébraux structurels et fonctionnels, jusqu’à la modélisation normative et aux travaux les plus récents du laboratoire. Les séances hebdomadaires, tout au long du semestre, associent cours, discussions et ateliers pratiques en Python. Note (réussite ou échec) : participation active, un exposé et une réflexion écrite. Présentation du cours, programme et lectures : [page du cours](https://mhm-lab.github.io/parsing-individual-differences/).
 
 - id: fifty-ideas
+  who: Thomas Wolfers
   title: "Landmark Ideas in Neuroscience, Psychology & Machine Learning"
   homepage: "https://mhm-lab.github.io/50-influential-ideas/"
   when: "Summer term · most Thursdays, 12:15–13:45"
@@ -87,6 +89,7 @@
   details_fr: >-
     Quatorze idées, environ huit issues des neurosciences, trois de la psychologie et trois de l’apprentissage automatique, chacune suivie de son origine à son influence entre disciplines. Chaque séance se déroule en deux parties de 40 minutes séparées par une pause de 10 minutes. Note (réussite ou échec) : participation active et une réflexion critique écrite sur un article de recherche. Présentation du cours, programme et lectures : [site du cours](https://mhm-lab.github.io/50-influential-ideas/).
 - id: seminar
+  who: Thomas Wolfers
   title: "Seminar: Neuroscience and Machine Learning"
   when: "Summer & winter term · selective, max. five students · Fridays, 14:15–15:30"
   when_de: "Sommer- & Wintersemester · mit Auswahlverfahren, max. fünf Studierende · freitags, 14:15–15:30 Uhr"

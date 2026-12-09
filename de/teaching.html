@@ -12,6 +12,7 @@ description: "Kurse und Seminare zu Neurowissenschaft, Bildgebung des Gehirns, m
 <section class="course" id="{{ course.id }}">
 <h2>{{ course.title }}</h2>
 <p class="meta">{{ course.when_de }}</p>
+{% if course.who %}<p class="who">Lehrende: {{ course.who }}</p>{% endif %}
 {{ course.teaser_de | markdownify }}
 {% if course.homepage %}<p class="buttons compact"><a class="button" href="{{ course.homepage }}">Zur Kurs-Homepage →</a></p>{% endif %}
 <details class="course-details">
