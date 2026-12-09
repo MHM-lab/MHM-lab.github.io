@@ -6,17 +6,21 @@ description: "Open positions, theses, and internships at the laboratory for Ment
 
 <p class="highlight">Curious, driven, kind, and ready to put in the work? We would love to hear from you.</p>
 
-## Open positions
+## Open positions in the lab
 
-*Open calls* for postdoc, PhD, data scientist, and HiWi positions are posted here.
+Open calls for postdoc, PhD, data scientist, and HiWi positions are posted here.
 
-*Fellowships and questions:* we are glad to support applications for your own funding with us, such as a Marie Curie fellowship. Questions of any kind are welcome too.
+## Fellowships in the lab
 
-*To apply*, email [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and contact details for your references: their official university or company email address and phone number.
+We are glad to support applications for your own funding with us, such as a Marie Curie fellowship.
 
 ## Theses and internships
 
 Students interested in a bachelor's or master's thesis or an internship are welcome to apply directly, or to first join our [selective seminar](/teaching/#seminar) to get to know the lab.
+
+## How to apply
+
+Email [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and contact details for your references: their official university or company email address and phone number. Questions of any kind are welcome too.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Working with us</h2>

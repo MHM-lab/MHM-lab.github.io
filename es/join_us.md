@@ -7,17 +7,21 @@ description: "Puestos vacantes, tesis y prácticas en el laboratorio Mental Heal
 
 <p class="highlight">¿Siente curiosidad y motivación, valora la amabilidad y tiene ganas de esforzarse? Nos encantará saber de usted.</p>
 
-## Puestos vacantes
+## Puestos vacantes en el laboratorio
 
-*Convocatorias:* aquí publicamos los puestos de posdoc, doctorado, ciencia de datos y asistente estudiantil (HiWi).
+Aquí publicamos los puestos de posdoc, doctorado, ciencia de datos y asistente estudiantil (HiWi).
 
-*Becas y preguntas:* con gusto apoyamos las solicitudes de financiación propia con nosotros, como una beca Marie Curie. También son bienvenidas preguntas de cualquier tipo.
+## Becas en el laboratorio
 
-*Candidaturas:* envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los datos de contacto de sus referencias: su correo oficial de universidad o empresa y su teléfono.
+Con gusto apoyamos las solicitudes de financiación propia con nosotros, como una beca Marie Curie.
 
 ## Tesis y prácticas
 
 Si le interesa realizar con nosotros una tesis de grado o de máster, o unas prácticas, puede presentar su candidatura directamente o participar primero en nuestro [seminario con selección previa](/es/teaching/#seminar) para conocer el laboratorio.
+
+## Cómo presentar su candidatura
+
+Envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los datos de contacto de sus referencias: su correo oficial de universidad o empresa y su teléfono. También son bienvenidas preguntas de cualquier tipo.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Trabajar con nosotros</h2>
