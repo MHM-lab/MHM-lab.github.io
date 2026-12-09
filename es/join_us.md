@@ -21,7 +21,7 @@ Si le interesa realizar con nosotros una tesis de grado o de máster, o unas pr�
 
 ## Cómo presentar su candidatura
 
-Envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los datos de contacto de sus referencias: su correo oficial de universidad o empresa y su teléfono. También son bienvenidas preguntas de cualquier tipo.
+Envíe por correo electrónico a [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) su CV, una breve descripción de sus intereses y los datos de contacto de sus referencias: su correo oficial de universidad o empresa y, si es posible, su teléfono. También son bienvenidas preguntas de cualquier tipo.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Trabajar con nosotros</h2>

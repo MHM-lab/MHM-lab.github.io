@@ -21,7 +21,7 @@ description: "耶拿大学（弗里德里希·席勒大学）Mental Health Mappi
 
 ## 申请方式
 
-请通过电子邮件向 [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) 发送您的简历、简短的研究兴趣陈述，以及推荐人的联系方式：其大学或公司的官方电子邮箱和电话号码。也欢迎提出任何问题。
+请通过电子邮件向 [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) 发送您的简历、简短的研究兴趣陈述，以及推荐人的联系方式：其大学或公司的官方电子邮箱，如有可能也请提供电话号码。也欢迎提出任何问题。
 
 <!-- 带有 "toggle" 类的按钮会就地展开 id 相同的 <section class="toggle-panel">。 -->
 <h2>与我们共事</h2>

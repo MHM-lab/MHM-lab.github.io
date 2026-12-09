@@ -20,7 +20,7 @@ Students interested in a bachelor's or master's thesis or an internship are welc
 
 ## How to apply
 
-Email [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and contact details for your references: their official university or company email address and phone number. Questions of any kind are welcome too.
+Email [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) your CV, a short statement of your interests, and contact details for your references: their official university or company email address and, if possible, phone number. Questions of any kind are welcome too.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Working with us</h2>

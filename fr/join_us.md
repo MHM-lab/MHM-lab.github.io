@@ -21,7 +21,7 @@ Les étudiants intéressés par un mémoire de licence ou de master, ou par un s
 
 ## Comment postuler
 
-Envoyez par e-mail à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV, une courte présentation de vos centres d’intérêt et les coordonnées de vos référents : leur adresse e-mail officielle d’université ou d’entreprise et leur numéro de téléphone. Les questions de tout ordre sont aussi les bienvenues.
+Envoyez par e-mail à [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) votre CV, une courte présentation de vos centres d’intérêt et les coordonnées de vos référents : leur adresse e-mail officielle d’université ou d’entreprise et, si possible, leur numéro de téléphone. Les questions de tout ordre sont aussi les bienvenues.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Travailler avec nous</h2>

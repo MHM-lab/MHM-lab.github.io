@@ -21,7 +21,7 @@ Studierende, die sich für eine Bachelor- oder Masterarbeit oder ein Praktikum i
 
 ## So bewerben Sie sich
 
-Senden Sie [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) per E-Mail Ihren Lebenslauf, eine kurze Darstellung Ihrer Interessen und die Kontaktdaten Ihrer Referenzen: deren offizielle E-Mail-Adresse der Universität oder des Unternehmens und Telefonnummer. Auch Fragen aller Art sind willkommen.
+Senden Sie [Thomas Wolfers](mailto:dr.thomas.wolfers@gmail.com) per E-Mail Ihren Lebenslauf, eine kurze Darstellung Ihrer Interessen und die Kontaktdaten Ihrer Referenzen: deren offizielle E-Mail-Adresse der Universität oder des Unternehmens und, wenn möglich, Telefonnummer. Auch Fragen aller Art sind willkommen.
 
 <!-- Buttons with class "toggle" open the <section class="toggle-panel"> with the same id, in place. -->
 <h2>Arbeiten bei uns</h2>
