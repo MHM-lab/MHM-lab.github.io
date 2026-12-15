@@ -49,16 +49,16 @@
     Accepté : la référence normative de Yanwu Yang pour la dynamique du cerveau humain tout au long de la vie.
 - year: 2026
   first_author: Frotscher
-  title: 'Deep Unsupervised Anomaly Detection in Brain Imaging: Large-Scale Benchmarking and Bias Analysis'
+  title: 'Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis'
   id: anomaly-detection
-  date: "2026-10"
+  date: "2026-12"
   highlight: >-
-    Accepted: Alexander Frotscher's large-scale benchmark of anomaly detection in brain imaging.
+    Published: Alexander Frotscher's large-scale benchmark of unsupervised anomaly detection in brain MRI.
   highlight_de: >-
-    Angenommen: Alexander Frotschers groß angelegter Benchmark zur Anomalieerkennung in der Bildgebung des Gehirns.
-  venue: npj Digital Medicine (accepted)
-  link: https://arxiv.org/abs/2512.01534
-  link_text: Preprint
+    Erschienen: Alexander Frotschers groß angelegter Benchmark zur unüberwachten Anomalieerkennung in der Hirn-MRT.
+  venue: npj Digital Medicine
+  link: https://www.nature.com/articles/s41746-026-03516-2
+  link_text: Paper
   summary: >-
     We build a large multi-center benchmark for deep unsupervised anomaly detection in brain imaging,
     trained on about 460,000 slices from healthy brains. Performance varies substantially across
@@ -71,19 +71,19 @@
     systematische Verzerrungen und methodische Grenzen, die künftige Algorithmen überwinden müssen.
   summary_zh: >-
     我们构建了一个大型多中心基准，用于评估脑成像中的深度无监督异常检测，训练数据为约46万张健康大脑切片。不同扫描仪、病灶类型和人口学特征之间的性能差异很大，揭示了未来算法必须克服的系统性偏差和方法学局限。
-  highlight_zh: 已接收：Alexander Frotscher 关于脑成像异常检测的大规模基准研究。
+  highlight_zh: 已发表：Alexander Frotscher 关于脑部 MRI 无监督异常检测的大规模基准研究。
   summary_hi: >-
     हम ब्रेन इमेजिंग में डीप अनसुपरवाइज़्ड एनॉमली डिटेक्शन के लिए एक बड़ा बहु-केंद्रीय बेंचमार्क बनाते हैं, जिसमें मॉडल स्वस्थ मस्तिष्कों की लगभग 4,60,000 स्लाइस पर प्रशिक्षित किए गए हैं। प्रदर्शन स्कैनर, घाव (लीज़न) के प्रकार और जनसांख्यिकी के अनुसार काफ़ी बदलता है। इससे व्यवस्थित पूर्वाग्रह और ऐसी पद्धतिगत सीमाएँ सामने आती हैं जिन्हें भविष्य के एल्गोरिदम को पार करना होगा।
   highlight_hi: >-
-    स्वीकृत: ब्रेन इमेजिंग में एनॉमली डिटेक्शन पर Alexander Frotscher का बड़े पैमाने का बेंचमार्क।
+    प्रकाशित: ब्रेन MRI में अनसुपरवाइज़्ड एनॉमली डिटेक्शन पर Alexander Frotscher का बड़े पैमाने का बेंचमार्क।
   summary_es: >-
     Construimos un amplio banco de pruebas multicéntrico para la detección profunda no supervisada de anomalías en imagen cerebral, entrenado con unos 460 000 cortes de cerebros sanos. El rendimiento varía considerablemente según el escáner, el tipo de lesión y las características demográficas, lo que revela sesgos sistemáticos y límites metodológicos que los futuros algoritmos deberán superar.
   highlight_es: >-
-    Aceptado: el banco de pruebas a gran escala de Alexander Frotscher para la detección de anomalías en imagen cerebral.
+    Publicado: el banco de pruebas a gran escala de Alexander Frotscher para la detección no supervisada de anomalías en resonancia magnética cerebral.
   summary_fr: >-
     Nous construisons un vaste banc d’essai multicentrique pour la détection profonde et non supervisée d’anomalies en imagerie cérébrale, entraîné sur environ 460 000 coupes de cerveaux sains. Les performances varient fortement selon les scanners, les types de lésions et les caractéristiques démographiques, ce qui révèle des biais systématiques et des limites méthodologiques que les futurs algorithmes devront surmonter.
   highlight_fr: >-
-    Accepté : le banc d’essai à grande échelle d’Alexander Frotscher pour la détection d’anomalies en imagerie cérébrale.
+    Publié : le banc d’essai à grande échelle d’Alexander Frotscher pour la détection non supervisée d’anomalies en IRM cérébrale.
 - year: 2026
   first_author: Zabihi
   title: 'SIGMA-VAE: Sketched Isotropic Gaussian Multi-view Autoencoder for Normative Modeling'
